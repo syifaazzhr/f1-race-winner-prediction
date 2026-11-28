@@ -37,7 +37,7 @@ The dataset contains driver, constructor, grid, qualifying, circuit, temporal, r
 .
 ├── README.md
 ├── requirements.txt
-├── notebooks/
+├── code/
 │   ├── EDA.ipynb
 │   └── Modelling.ipynb
 ├── dataset/
@@ -65,11 +65,7 @@ The checks found that the dataset is highly imbalanced: only 5% of driver-race r
 
 ### 2. Data Cleaning and Feature Engineering
 
-The EDA notebook validates and prepares the data, then saves the cleaned dataset for modelling.
-
-The modelling notebook creates historical driver and constructor features, including previous race counts, wins, win and podium rates, average points, and recent form over the last five races. Historical values are shifted so that a race's outcome is never used to construct features for that same race.
-
-Only intended pre-race information is used as model input. Post-race outcomes and in-race statistics are excluded to reduce target leakage. Numerical and categorical preprocessing is performed inside a scikit-learn pipeline.
+The EDA notebook validates and prepares the data, then saves the cleaned dataset for modelling. The modelling notebook creates historical driver and constructor features, including previous race counts, wins, win and podium rates, average points, and recent form over the last five races. Historical values are shifted so that a race's outcome is never used to construct features for that same race. Only intended pre-race information is used as model input. Post-race outcomes and in-race statistics are excluded to reduce target leakage. Numerical and categorical preprocessing is performed inside a scikit-learn pipeline.
 
 ### 3. Chronological Data Split
 
@@ -92,11 +88,7 @@ Four classification algorithms are compared:
 - Random Forest
 - XGBoost
 
-Baseline configurations and tuned versions are evaluated. Randomized hyperparameter search uses chronological folds. A class-weight sensitivity experiment is also conducted because the winner class represents only 5% of the records.
-
-The selected candidate is chosen using validation race-level Top-1 Accuracy, with PR-AUC and F1-Score as supporting criteria. The selected model is **Logistic Regression with balanced class weights (baseline configuration)**. The classification threshold is separately selected on validation data by maximizing F1-Score; the selected threshold is **0.857**.
-
-The model is then refitted using the combined training and validation data. The test seasons are not used to fit the final pipeline.
+Baseline configurations and tuned versions are evaluated. Randomized hyperparameter search uses chronological folds. A class-weight sensitivity experiment is also conducted because the winner class represents only 5% of the records. The selected candidate is chosen using validation race-level Top-1 Accuracy, with PR-AUC and F1-Score as supporting criteria. The selected model is **Logistic Regression with balanced class weights (baseline configuration)**. The classification threshold is separately selected on validation data by maximizing F1-Score; the selected threshold is **0.857**. The model is then refitted using the combined training and validation data. The test seasons are not used to fit the final pipeline.
 
 ### 5. Evaluation Strategy
 
@@ -136,9 +128,7 @@ The final model was evaluated on 64 test races.
 | Highest recent constructor points | 21.88% | 12.50–32.81% | 51.56% | 0.4193 |
 | Random expectation | 5.00% | — | 15.00% | 0.1799 |
 
-The model correctly identified **12 of 64 race winners**. Its Top-1 Accuracy was 15.62 percentage points lower than the pole-position rule. The paired bootstrap 95% confidence interval for this difference was −28.12 to −3.12 percentage points, indicating that the pole-position rule performed better on this test set.
-
-The model performed better than random selection and had a higher Top-3 Accuracy than the prior-driver-win-rate baseline. However, it did not establish an advantage over the pole-position rule.
+The model correctly identified **12 of 64 race winners**. Its Top-1 Accuracy was 15.62 percentage points lower than the pole-position rule. The paired bootstrap 95% confidence interval for this difference was −28.12 to −3.12 percentage points, indicating that the pole-position rule performed better on this test set. The model performed better than random selection and had a higher Top-3 Accuracy than the prior-driver-win-rate baseline. However, it did not establish an advantage over the pole-position rule.
 
 ### Follow-up: Rolling-Origin Cross-Validation and Feature Ablation
 
@@ -180,14 +170,6 @@ The grid-only model reproduces the pole-position rule. Adding the other feature 
 - **Independent driver scoring:** the classifiers score each driver independently rather than modelling the competition among drivers in a race directly.
 - **Test-set history:** an earlier version of the modelling notebook had already been evaluated on the test seasons before the follow-up analysis was added. The follow-up itself uses training and validation seasons only. Further model iterations should be judged using cross-validation, and any new test evaluation should be labelled exploratory.
 
-## Next Steps
-
-1. Create circuit-neutral qualifying features, such as each driver's time gap to the fastest qualifier in the same race.
-2. Evaluate race-level ranking approaches, such as conditional logistic regression or learning-to-rank methods.
-3. Compare models using rolling-origin cross-validation over more evaluation windows.
-4. Repeat the workflow using real Formula 1 data, after checking the data provider's licence and permitted use.
-5. Further assess and calibrate race-normalized win probabilities if probability estimates are part of the intended output.
-
 ## Model and Evaluation Artifacts
 
 The modelling notebook saves the following files to `model/`:
@@ -199,12 +181,3 @@ The modelling notebook saves the following files to `model/`:
 - `f1_feature_group_importance.csv` — feature-group permutation importance.
 - `f1_followup_cv_summary.csv` and `f1_followup_cv_by_fold.csv` — rolling-origin follow-up results.
 - `f1_classification_threshold.txt` and `f1_run_config.json` — selected threshold and run configuration.
-
-## Author
-
-**[Your Name]**  
-[GitHub] · [LinkedIn] · [Portfolio]
-
-## Licence
-
-[Specify the licence for this repository. For example, MIT.]

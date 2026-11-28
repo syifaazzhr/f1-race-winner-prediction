@@ -1,0 +1,6 @@
+Method,Top-1 Accuracy,Top-3 Accuracy,Top-5 Accuracy,MRR,Mean Winner Rank
+Logistic Regression (final model),0.1875,0.53125,0.75,0.42816649496336995,3.9375
+Pole position (grid_position = 1),0.34375,0.65625,0.859375,0.5517310380591631,3.0625
+Highest prior driver win rate,0.234375,0.3125,0.40625,0.3538256119525469,7.640625
+Highest constructor recent points,0.21875,0.515625,0.625,0.4192518916438953,5.359375
+Random (expected),0.049999999999999996,0.15,0.25,0.1798869828571841,10.5

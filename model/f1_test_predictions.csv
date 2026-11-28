@@ -1,0 +1,1281 @@
+season,round,race_name,driver,constructor,grid_position,winner,win_probability,predicted_rank,predicted_winner
+2032,1,Grand Prix of Solaria,Anders Marino,Solar GP,1,0,0.9393009790570594,1,True
+2032,1,Grand Prix of Solaria,Bruno Sharma,Vertex Racing,2,0,0.762614213667873,2,False
+2032,1,Grand Prix of Solaria,Vikram Tanaka,Hyperion Motorsport,5,0,0.33823703240072595,3,False
+2032,1,Grand Prix of Solaria,Haruto Kowalski,Vertex Racing,8,0,0.2756640127446663,4,False
+2032,1,Grand Prix of Solaria,Ethan Baranov,Titan Racing,3,1,0.24291033815734014,5,False
+2032,1,Grand Prix of Solaria,Seojun Andersen,Apex Motorsport,6,0,0.23596571187986093,6,False
+2032,1,Grand Prix of Solaria,Aryan Park,Solar GP,13,0,0.13264447346772823,7,False
+2032,1,Grand Prix of Solaria,Tariq Karlsson,Nova Motorsport,4,0,0.12940865790100275,8,False
+2032,1,Grand Prix of Solaria,Connor Novikov,Red Falcon Racing,7,0,0.0874688351865726,9,False
+2032,1,Grand Prix of Solaria,Hao Holm,Apex Motorsport,11,0,0.07617036988642538,10,False
+2032,1,Grand Prix of Solaria,Magnus Solberg,Phoenix Racing,9,0,0.05282950776529145,11,False
+2032,1,Grand Prix of Solaria,Nico Alvarez,Hyperion Motorsport,10,0,0.04776662819751728,12,False
+2032,1,Grand Prix of Solaria,Rafael Choi,Titan Racing,12,0,0.0314727424543155,13,False
+2032,1,Grand Prix of Solaria,Theo Rahman,Nova Motorsport,14,0,0.03126929904362286,14,False
+2032,1,Grand Prix of Solaria,Callum Fedorov,Velocity GP,15,0,0.027316070419819025,15,False
+2032,1,Grand Prix of Solaria,Matteo Moreau,Velocity GP,16,0,0.0016178762253890287,16,False
+2032,1,Grand Prix of Solaria,Lucas Pereira,Red Falcon Racing,17,0,0.0008499831960671625,17,False
+2032,1,Grand Prix of Solaria,Jack Martinez,Phoenix Racing,18,0,0.0005171438072549367,18,False
+2032,1,Grand Prix of Solaria,Pieter Diallo,Quantum F1,20,0,0.0003555538199396331,19,False
+2032,1,Grand Prix of Solaria,Ivan Ferreira,Quantum F1,19,0,0.00014044937465782414,20,False
+2032,2,Northlight Grand Prix,Anders Marino,Solar GP,6,0,0.7709824818300022,1,True
+2032,2,Northlight Grand Prix,Rafael Choi,Titan Racing,1,1,0.7069283677056377,2,False
+2032,2,Northlight Grand Prix,Seojun Andersen,Apex Motorsport,3,0,0.6466763164144325,3,False
+2032,2,Northlight Grand Prix,Bruno Sharma,Vertex Racing,5,0,0.6000991747708306,4,False
+2032,2,Northlight Grand Prix,Connor Novikov,Red Falcon Racing,2,0,0.5636002883043318,5,False
+2032,2,Northlight Grand Prix,Hao Holm,Apex Motorsport,4,0,0.5629553179261334,6,False
+2032,2,Northlight Grand Prix,Aryan Park,Solar GP,10,0,0.2930891491634421,7,False
+2032,2,Northlight Grand Prix,Vikram Tanaka,Hyperion Motorsport,8,0,0.18009656518996978,8,False
+2032,2,Northlight Grand Prix,Matteo Moreau,Velocity GP,12,0,0.15636941937379728,9,False
+2032,2,Northlight Grand Prix,Magnus Solberg,Phoenix Racing,9,0,0.07874340973642709,10,False
+2032,2,Northlight Grand Prix,Jack Martinez,Phoenix Racing,13,0,0.07732657128071606,11,False
+2032,2,Northlight Grand Prix,Ethan Baranov,Titan Racing,7,0,0.06891019838646337,12,False
+2032,2,Northlight Grand Prix,Theo Rahman,Nova Motorsport,14,0,0.04960267666664111,13,False
+2032,2,Northlight Grand Prix,Lucas Pereira,Red Falcon Racing,15,0,0.04659602582271424,14,False
+2032,2,Northlight Grand Prix,Tariq Karlsson,Nova Motorsport,11,0,0.02543538347447151,15,False
+2032,2,Northlight Grand Prix,Pieter Diallo,Quantum F1,16,0,0.0041779106747781335,16,False
+2032,2,Northlight Grand Prix,Haruto Kowalski,Vertex Racing,18,0,0.0017347406275353024,17,False
+2032,2,Northlight Grand Prix,Callum Fedorov,Velocity GP,17,0,0.001020884641574301,18,False
+2032,2,Northlight Grand Prix,Nico Alvarez,Hyperion Motorsport,19,0,0.0005247180747575897,19,False
+2032,2,Northlight Grand Prix,Ivan Ferreira,Quantum F1,20,0,0.00019849983910004163,20,False
+2032,3,Meridian Grand Prix,Matteo Moreau,Velocity GP,2,0,0.8545076017010467,1,True
+2032,3,Meridian Grand Prix,Bruno Sharma,Vertex Racing,1,0,0.8501596523099384,2,False
+2032,3,Meridian Grand Prix,Lucas Pereira,Red Falcon Racing,6,0,0.4642878730487925,3,False
+2032,3,Meridian Grand Prix,Connor Novikov,Red Falcon Racing,3,0,0.431752221239973,4,False
+2032,3,Meridian Grand Prix,Vikram Tanaka,Hyperion Motorsport,5,0,0.4030299652162099,5,False
+2032,3,Meridian Grand Prix,Haruto Kowalski,Vertex Racing,8,0,0.4026250670726973,6,False
+2032,3,Meridian Grand Prix,Seojun Andersen,Apex Motorsport,7,0,0.21381433634665142,7,False
+2032,3,Meridian Grand Prix,Ethan Baranov,Titan Racing,4,1,0.18141507533900744,8,False
+2032,3,Meridian Grand Prix,Anders Marino,Solar GP,13,0,0.1671511862849667,9,False
+2032,3,Meridian Grand Prix,Hao Holm,Apex Motorsport,9,0,0.10508052803410649,10,False
+2032,3,Meridian Grand Prix,Nico Alvarez,Hyperion Motorsport,11,0,0.07245936133375926,11,False
+2032,3,Meridian Grand Prix,Callum Fedorov,Velocity GP,12,0,0.06388840663184692,12,False
+2032,3,Meridian Grand Prix,Theo Rahman,Nova Motorsport,15,0,0.024870972594256788,13,False
+2032,3,Meridian Grand Prix,Tariq Karlsson,Nova Motorsport,10,0,0.016273159577821796,14,False
+2032,3,Meridian Grand Prix,Rafael Choi,Titan Racing,14,0,0.0114640845368545,15,False
+2032,3,Meridian Grand Prix,Aryan Park,Solar GP,18,0,0.004069711078033791,16,False
+2032,3,Meridian Grand Prix,Jack Martinez,Phoenix Racing,17,0,0.0021838803989105552,17,False
+2032,3,Meridian Grand Prix,Pieter Diallo,Quantum F1,19,0,0.0017315792298201104,18,False
+2032,3,Meridian Grand Prix,Magnus Solberg,Phoenix Racing,16,0,0.0015352226465173088,19,False
+2032,3,Meridian Grand Prix,Ivan Ferreira,Quantum F1,20,0,0.0003318682882984782,20,False
+2032,4,Desert Bloom Grand Prix,Hao Holm,Apex Motorsport,1,0,0.7788644465282258,1,True
+2032,4,Desert Bloom Grand Prix,Haruto Kowalski,Vertex Racing,4,0,0.7644710175889063,2,False
+2032,4,Desert Bloom Grand Prix,Vikram Tanaka,Hyperion Motorsport,2,0,0.7103731495434842,3,False
+2032,4,Desert Bloom Grand Prix,Theo Rahman,Nova Motorsport,5,0,0.4805559770237628,4,False
+2032,4,Desert Bloom Grand Prix,Bruno Sharma,Vertex Racing,7,0,0.32873533394945537,5,False
+2032,4,Desert Bloom Grand Prix,Tariq Karlsson,Nova Motorsport,3,0,0.23970899102186538,6,False
+2032,4,Desert Bloom Grand Prix,Lucas Pereira,Red Falcon Racing,9,1,0.21731113391588552,7,False
+2032,4,Desert Bloom Grand Prix,Anders Marino,Solar GP,13,0,0.18270826881793206,8,False
+2032,4,Desert Bloom Grand Prix,Rafael Choi,Titan Racing,8,0,0.07145509353929054,9,False
+2032,4,Desert Bloom Grand Prix,Ethan Baranov,Titan Racing,6,0,0.06375456879474974,10,False
+2032,4,Desert Bloom Grand Prix,Seojun Andersen,Apex Motorsport,12,0,0.060354485076271294,11,False
+2032,4,Desert Bloom Grand Prix,Nico Alvarez,Hyperion Motorsport,10,0,0.05991028734996476,12,False
+2032,4,Desert Bloom Grand Prix,Matteo Moreau,Velocity GP,14,0,0.053958753164968946,13,False
+2032,4,Desert Bloom Grand Prix,Connor Novikov,Red Falcon Racing,11,0,0.038773442453068664,14,False
+2032,4,Desert Bloom Grand Prix,Jack Martinez,Phoenix Racing,15,0,0.028057216366248975,15,False
+2032,4,Desert Bloom Grand Prix,Aryan Park,Solar GP,16,0,0.007092114395592056,16,False
+2032,4,Desert Bloom Grand Prix,Callum Fedorov,Velocity GP,18,0,0.00135810056608546,17,False
+2032,4,Desert Bloom Grand Prix,Pieter Diallo,Quantum F1,19,0,0.0012524130209533033,18,False
+2032,4,Desert Bloom Grand Prix,Magnus Solberg,Phoenix Racing,17,0,0.0005639540348895617,19,False
+2032,4,Desert Bloom Grand Prix,Ivan Ferreira,Quantum F1,20,0,0.00020743597656554412,20,False
+2032,5,Crimson Bay Grand Prix,Anders Marino,Solar GP,4,0,0.8906478649531089,1,True
+2032,5,Crimson Bay Grand Prix,Bruno Sharma,Vertex Racing,1,0,0.8885780894184795,2,False
+2032,5,Crimson Bay Grand Prix,Seojun Andersen,Apex Motorsport,2,0,0.7518546371607082,3,False
+2032,5,Crimson Bay Grand Prix,Haruto Kowalski,Vertex Racing,7,0,0.566425945048872,4,False
+2032,5,Crimson Bay Grand Prix,Connor Novikov,Red Falcon Racing,3,0,0.4688417396119964,5,False
+2032,5,Crimson Bay Grand Prix,Pieter Diallo,Quantum F1,8,0,0.42543077053606165,6,False
+2032,5,Crimson Bay Grand Prix,Hao Holm,Apex Motorsport,6,1,0.370145790392519,7,False
+2032,5,Crimson Bay Grand Prix,Rafael Choi,Titan Racing,5,0,0.2517690629609179,8,False
+2032,5,Crimson Bay Grand Prix,Lucas Pereira,Red Falcon Racing,9,0,0.20832173975464724,9,False
+2032,5,Crimson Bay Grand Prix,Vikram Tanaka,Hyperion Motorsport,12,0,0.11564461661093586,10,False
+2032,5,Crimson Bay Grand Prix,Matteo Moreau,Velocity GP,14,0,0.08462597421980537,11,False
+2032,5,Crimson Bay Grand Prix,Nico Alvarez,Hyperion Motorsport,10,0,0.07890172127312446,12,False
+2032,5,Crimson Bay Grand Prix,Theo Rahman,Nova Motorsport,15,0,0.03740285780574463,13,False
+2032,5,Crimson Bay Grand Prix,Ethan Baranov,Titan Racing,11,0,0.02086927331723453,14,False
+2032,5,Crimson Bay Grand Prix,Tariq Karlsson,Nova Motorsport,13,0,0.012893694015486496,15,False
+2032,5,Crimson Bay Grand Prix,Aryan Park,Solar GP,16,0,0.004551567177860878,16,False
+2032,5,Crimson Bay Grand Prix,Ivan Ferreira,Quantum F1,17,0,0.0005248754257338767,17,False
+2032,5,Crimson Bay Grand Prix,Callum Fedorov,Velocity GP,19,0,0.0005003584782440443,18,False
+2032,5,Crimson Bay Grand Prix,Jack Martinez,Phoenix Racing,20,0,0.0003333368650382172,19,False
+2032,5,Crimson Bay Grand Prix,Magnus Solberg,Phoenix Racing,18,0,0.00029178193553214157,20,False
+2032,6,Silverwind Grand Prix,Seojun Andersen,Apex Motorsport,3,0,0.6521489460634992,1,True
+2032,6,Silverwind Grand Prix,Lucas Pereira,Red Falcon Racing,5,1,0.5743220276970312,2,False
+2032,6,Silverwind Grand Prix,Hao Holm,Apex Motorsport,4,0,0.45027577458879664,3,False
+2032,6,Silverwind Grand Prix,Anders Marino,Solar GP,11,0,0.436171156490273,4,False
+2032,6,Silverwind Grand Prix,Vikram Tanaka,Hyperion Motorsport,6,0,0.4167236779166705,5,False
+2032,6,Silverwind Grand Prix,Tariq Karlsson,Nova Motorsport,2,0,0.4031815476762706,6,False
+2032,6,Silverwind Grand Prix,Ethan Baranov,Titan Racing,1,0,0.39375348268660065,7,False
+2032,6,Silverwind Grand Prix,Callum Fedorov,Velocity GP,7,0,0.3628169831332617,8,False
+2032,6,Silverwind Grand Prix,Bruno Sharma,Vertex Racing,9,0,0.18916626160992303,9,False
+2032,6,Silverwind Grand Prix,Jack Martinez,Phoenix Racing,12,0,0.12971179204427744,10,False
+2032,6,Silverwind Grand Prix,Pieter Diallo,Quantum F1,13,0,0.12663464177767422,11,False
+2032,6,Silverwind Grand Prix,Rafael Choi,Titan Racing,8,0,0.08360762545512884,12,False
+2032,6,Silverwind Grand Prix,Magnus Solberg,Phoenix Racing,10,0,0.060066520451861734,13,False
+2032,6,Silverwind Grand Prix,Nico Alvarez,Hyperion Motorsport,15,0,0.024775307481170912,14,False
+2032,6,Silverwind Grand Prix,Connor Novikov,Red Falcon Racing,14,0,0.015241038385541904,15,False
+2032,6,Silverwind Grand Prix,Aryan Park,Solar GP,16,0,0.006371412440564315,16,False
+2032,6,Silverwind Grand Prix,Matteo Moreau,Velocity GP,17,0,0.0018150818802537166,17,False
+2032,6,Silverwind Grand Prix,Haruto Kowalski,Vertex Racing,19,0,0.001257282286681112,18,False
+2032,6,Silverwind Grand Prix,Theo Rahman,Nova Motorsport,18,0,0.0008000840698547018,19,False
+2032,6,Silverwind Grand Prix,Ivan Ferreira,Quantum F1,20,0,0.00018499214469848137,20,False
+2032,7,Copper Hills Grand Prix,Anders Marino,Solar GP,1,0,0.9387618523164709,1,True
+2032,7,Copper Hills Grand Prix,Seojun Andersen,Apex Motorsport,2,0,0.6454125831061331,2,False
+2032,7,Copper Hills Grand Prix,Hao Holm,Apex Motorsport,4,0,0.3276574171450063,3,False
+2032,7,Copper Hills Grand Prix,Haruto Kowalski,Vertex Racing,11,0,0.20608707179157204,4,False
+2032,7,Copper Hills Grand Prix,Connor Novikov,Red Falcon Racing,5,0,0.16536502281425972,5,False
+2032,7,Copper Hills Grand Prix,Ethan Baranov,Titan Racing,3,0,0.163395274214758,6,False
+2032,7,Copper Hills Grand Prix,Vikram Tanaka,Hyperion Motorsport,8,0,0.1562657230718126,7,False
+2032,7,Copper Hills Grand Prix,Callum Fedorov,Velocity GP,9,0,0.13012947779599127,8,False
+2032,7,Copper Hills Grand Prix,Bruno Sharma,Vertex Racing,10,1,0.0878624805799442,9,False
+2032,7,Copper Hills Grand Prix,Rafael Choi,Titan Racing,7,0,0.08481354027268959,10,False
+2032,7,Copper Hills Grand Prix,Matteo Moreau,Velocity GP,13,0,0.07020466293166003,11,False
+2032,7,Copper Hills Grand Prix,Tariq Karlsson,Nova Motorsport,6,0,0.06354631292594717,12,False
+2032,7,Copper Hills Grand Prix,Magnus Solberg,Phoenix Racing,12,0,0.03448747962377404,13,False
+2032,7,Copper Hills Grand Prix,Theo Rahman,Nova Motorsport,14,0,0.029333919738595303,14,False
+2032,7,Copper Hills Grand Prix,Lucas Pereira,Red Falcon Racing,15,0,0.01627196437337818,15,False
+2032,7,Copper Hills Grand Prix,Aryan Park,Solar GP,17,0,0.002225426047221363,16,False
+2032,7,Copper Hills Grand Prix,Pieter Diallo,Quantum F1,16,0,0.0020058335819257223,17,False
+2032,7,Copper Hills Grand Prix,Jack Martinez,Phoenix Racing,19,0,0.0004209134396518454,18,False
+2032,7,Copper Hills Grand Prix,Nico Alvarez,Hyperion Motorsport,18,0,0.0002931688546155774,19,False
+2032,7,Copper Hills Grand Prix,Ivan Ferreira,Quantum F1,20,0,0.0001075715439227866,20,False
+2032,8,Monsoon Coast Grand Prix,Anders Marino,Solar GP,2,1,0.9448630309980356,1,True
+2032,8,Monsoon Coast Grand Prix,Vikram Tanaka,Hyperion Motorsport,1,0,0.8310394607298228,2,False
+2032,8,Monsoon Coast Grand Prix,Lucas Pereira,Red Falcon Racing,3,0,0.6993919751734629,3,False
+2032,8,Monsoon Coast Grand Prix,Rafael Choi,Titan Racing,4,0,0.3580736294580706,4,False
+2032,8,Monsoon Coast Grand Prix,Aryan Park,Solar GP,12,0,0.2833212319874503,5,False
+2032,8,Monsoon Coast Grand Prix,Jack Martinez,Phoenix Racing,8,0,0.2687905853201077,6,False
+2032,8,Monsoon Coast Grand Prix,Seojun Andersen,Apex Motorsport,7,0,0.25920553265854324,7,False
+2032,8,Monsoon Coast Grand Prix,Matteo Moreau,Velocity GP,9,0,0.23401769404270742,8,False
+2032,8,Monsoon Coast Grand Prix,Bruno Sharma,Vertex Racing,11,0,0.1402880979720041,9,False
+2032,8,Monsoon Coast Grand Prix,Ethan Baranov,Titan Racing,5,0,0.11851607326257128,10,False
+2032,8,Monsoon Coast Grand Prix,Tariq Karlsson,Nova Motorsport,6,0,0.09937720201518063,11,False
+2032,8,Monsoon Coast Grand Prix,Theo Rahman,Nova Motorsport,13,0,0.06908800099736424,12,False
+2032,8,Monsoon Coast Grand Prix,Hao Holm,Apex Motorsport,10,0,0.06412890528777071,13,False
+2032,8,Monsoon Coast Grand Prix,Nico Alvarez,Hyperion Motorsport,14,0,0.029346699311274153,14,False
+2032,8,Monsoon Coast Grand Prix,Connor Novikov,Red Falcon Racing,15,0,0.009051326318487665,15,False
+2032,8,Monsoon Coast Grand Prix,Callum Fedorov,Velocity GP,16,0,0.001735583777745286,16,False
+2032,8,Monsoon Coast Grand Prix,Pieter Diallo,Quantum F1,18,0,0.00130579868625888,17,False
+2032,8,Monsoon Coast Grand Prix,Haruto Kowalski,Vertex Racing,20,0,0.0006636918793591173,18,False
+2032,8,Monsoon Coast Grand Prix,Magnus Solberg,Phoenix Racing,17,0,0.00043842829871678756,19,False
+2032,8,Monsoon Coast Grand Prix,Ivan Ferreira,Quantum F1,19,0,0.00021682746159740258,20,False
+2032,9,Iron Harbor Grand Prix,Anders Marino,Solar GP,5,0,0.8174265338636909,1,True
+2032,9,Iron Harbor Grand Prix,Hao Holm,Apex Motorsport,1,1,0.7835885562239487,2,False
+2032,9,Iron Harbor Grand Prix,Seojun Andersen,Apex Motorsport,2,0,0.7662013857657882,3,False
+2032,9,Iron Harbor Grand Prix,Connor Novikov,Red Falcon Racing,3,0,0.502716970765325,4,False
+2032,9,Iron Harbor Grand Prix,Haruto Kowalski,Vertex Racing,12,0,0.2625996482049387,5,False
+2032,9,Iron Harbor Grand Prix,Tariq Karlsson,Nova Motorsport,4,0,0.24486491094983556,6,False
+2032,9,Iron Harbor Grand Prix,Lucas Pereira,Red Falcon Racing,8,0,0.23882985223204972,7,False
+2032,9,Iron Harbor Grand Prix,Rafael Choi,Titan Racing,6,0,0.2148056381189064,8,False
+2032,9,Iron Harbor Grand Prix,Vikram Tanaka,Hyperion Motorsport,11,0,0.14020553162661945,9,False
+2032,9,Iron Harbor Grand Prix,Magnus Solberg,Phoenix Racing,9,0,0.1054321389233364,10,False
+2032,9,Iron Harbor Grand Prix,Matteo Moreau,Velocity GP,14,0,0.08151373824008093,11,False
+2032,9,Iron Harbor Grand Prix,Nico Alvarez,Hyperion Motorsport,10,0,0.07806856688008282,12,False
+2032,9,Iron Harbor Grand Prix,Bruno Sharma,Vertex Racing,13,0,0.0730310588823354,13,False
+2032,9,Iron Harbor Grand Prix,Ethan Baranov,Titan Racing,7,0,0.06835709193176001,14,False
+2032,9,Iron Harbor Grand Prix,Callum Fedorov,Velocity GP,15,0,0.041444519695450446,15,False
+2032,9,Iron Harbor Grand Prix,Aryan Park,Solar GP,17,0,0.005631347494034451,16,False
+2032,9,Iron Harbor Grand Prix,Theo Rahman,Nova Motorsport,16,0,0.00271367410911441,17,False
+2032,9,Iron Harbor Grand Prix,Pieter Diallo,Quantum F1,18,0,0.0019972201713896586,18,False
+2032,9,Iron Harbor Grand Prix,Jack Martinez,Phoenix Racing,19,0,0.0008413759060902226,19,False
+2032,9,Iron Harbor Grand Prix,Ivan Ferreira,Quantum F1,20,0,0.00023414727127516125,20,False
+2032,10,Golden Delta Grand Prix,Anders Marino,Solar GP,2,0,0.908102824165445,1,True
+2032,10,Golden Delta Grand Prix,Aryan Park,Solar GP,3,0,0.8421879234694776,2,False
+2032,10,Golden Delta Grand Prix,Matteo Moreau,Velocity GP,7,1,0.36922103746462015,3,False
+2032,10,Golden Delta Grand Prix,Ethan Baranov,Titan Racing,1,0,0.35720611452070467,4,False
+2032,10,Golden Delta Grand Prix,Lucas Pereira,Red Falcon Racing,6,0,0.3419540898536719,5,False
+2032,10,Golden Delta Grand Prix,Seojun Andersen,Apex Motorsport,5,0,0.3332989135761601,6,False
+2032,10,Golden Delta Grand Prix,Tariq Karlsson,Nova Motorsport,4,0,0.16382415646431353,7,False
+2032,10,Golden Delta Grand Prix,Bruno Sharma,Vertex Racing,8,0,0.16064884129540782,8,False
+2032,10,Golden Delta Grand Prix,Callum Fedorov,Velocity GP,9,0,0.14147366810980627,9,False
+2032,10,Golden Delta Grand Prix,Vikram Tanaka,Hyperion Motorsport,10,0,0.07894259263947287,10,False
+2032,10,Golden Delta Grand Prix,Pieter Diallo,Quantum F1,14,0,0.05322052427522764,11,False
+2032,10,Golden Delta Grand Prix,Hao Holm,Apex Motorsport,11,0,0.04210627810531275,12,False
+2032,10,Golden Delta Grand Prix,Jack Martinez,Phoenix Racing,15,0,0.02541753521380884,13,False
+2032,10,Golden Delta Grand Prix,Rafael Choi,Titan Racing,12,0,0.022458819199317703,14,False
+2032,10,Golden Delta Grand Prix,Connor Novikov,Red Falcon Racing,13,0,0.013112941426640738,15,False
+2032,10,Golden Delta Grand Prix,Theo Rahman,Nova Motorsport,16,0,0.002263476381371416,16,False
+2032,10,Golden Delta Grand Prix,Haruto Kowalski,Vertex Racing,19,0,0.0015836138082741418,17,False
+2032,10,Golden Delta Grand Prix,Ivan Ferreira,Quantum F1,17,0,0.0006712290445282816,18,False
+2032,10,Golden Delta Grand Prix,Magnus Solberg,Phoenix Racing,18,0,0.0004007507702102682,19,False
+2032,10,Golden Delta Grand Prix,Nico Alvarez,Hyperion Motorsport,20,0,0.00023849100928361955,20,False
+2032,11,Azure Coast Grand Prix,Theo Rahman,Nova Motorsport,1,1,0.8299740312845766,1,True
+2032,11,Azure Coast Grand Prix,Anders Marino,Solar GP,4,0,0.8195661614785813,2,False
+2032,11,Azure Coast Grand Prix,Bruno Sharma,Vertex Racing,3,0,0.6318069888642206,3,False
+2032,11,Azure Coast Grand Prix,Rafael Choi,Titan Racing,2,0,0.5056853122295568,4,False
+2032,11,Azure Coast Grand Prix,Hao Holm,Apex Motorsport,5,0,0.26799122606170334,5,False
+2032,11,Azure Coast Grand Prix,Vikram Tanaka,Hyperion Motorsport,7,0,0.22522072627808148,6,False
+2032,11,Azure Coast Grand Prix,Haruto Kowalski,Vertex Racing,10,0,0.1962382640596476,7,False
+2032,11,Azure Coast Grand Prix,Nico Alvarez,Hyperion Motorsport,8,0,0.1314128747601151,8,False
+2032,11,Azure Coast Grand Prix,Lucas Pereira,Red Falcon Racing,11,0,0.12794926928538097,9,False
+2032,11,Azure Coast Grand Prix,Ethan Baranov,Titan Racing,6,0,0.07036478818319153,10,False
+2032,11,Azure Coast Grand Prix,Seojun Andersen,Apex Motorsport,12,0,0.06834155425152275,11,False
+2032,11,Azure Coast Grand Prix,Ivan Ferreira,Quantum F1,13,0,0.03541575603635017,12,False
+2032,11,Azure Coast Grand Prix,Callum Fedorov,Velocity GP,15,0,0.02984828665972519,13,False
+2032,11,Azure Coast Grand Prix,Magnus Solberg,Phoenix Racing,14,0,0.021203139861554192,14,False
+2032,11,Azure Coast Grand Prix,Tariq Karlsson,Nova Motorsport,9,0,0.02101508890858327,15,False
+2032,11,Azure Coast Grand Prix,Pieter Diallo,Quantum F1,16,0,0.0011532114109680032,16,False
+2032,11,Azure Coast Grand Prix,Aryan Park,Solar GP,20,0,0.00033534551410773427,17,False
+2032,11,Azure Coast Grand Prix,Matteo Moreau,Velocity GP,18,0,0.00029497016249276873,18,False
+2032,11,Azure Coast Grand Prix,Jack Martinez,Phoenix Racing,19,0,0.00020586536403555147,19,False
+2032,11,Azure Coast Grand Prix,Connor Novikov,Red Falcon Racing,17,0,0.00011095134115949421,20,False
+2032,12,Sable Dunes Grand Prix,Anders Marino,Solar GP,3,0,0.9132454432472502,1,True
+2032,12,Sable Dunes Grand Prix,Haruto Kowalski,Vertex Racing,5,0,0.762874222611814,2,False
+2032,12,Sable Dunes Grand Prix,Hao Holm,Apex Motorsport,2,0,0.6925516548089058,3,False
+2032,12,Sable Dunes Grand Prix,Ethan Baranov,Titan Racing,1,0,0.48893128197918845,4,False
+2032,12,Sable Dunes Grand Prix,Matteo Moreau,Velocity GP,6,0,0.4874303918549913,5,False
+2032,12,Sable Dunes Grand Prix,Connor Novikov,Red Falcon Racing,4,1,0.37141708644620075,6,False
+2032,12,Sable Dunes Grand Prix,Seojun Andersen,Apex Motorsport,7,0,0.27450303518239094,7,False
+2032,12,Sable Dunes Grand Prix,Lucas Pereira,Red Falcon Racing,11,0,0.16392350575271686,8,False
+2032,12,Sable Dunes Grand Prix,Callum Fedorov,Velocity GP,10,0,0.13707639200463945,9,False
+2032,12,Sable Dunes Grand Prix,Rafael Choi,Titan Racing,8,0,0.09990671006799318,10,False
+2032,12,Sable Dunes Grand Prix,Bruno Sharma,Vertex Racing,12,0,0.09531137501688786,11,False
+2032,12,Sable Dunes Grand Prix,Vikram Tanaka,Hyperion Motorsport,14,0,0.048938349119479224,12,False
+2032,12,Sable Dunes Grand Prix,Magnus Solberg,Phoenix Racing,13,0,0.0364529833823003,13,False
+2032,12,Sable Dunes Grand Prix,Tariq Karlsson,Nova Motorsport,9,0,0.03390043813478322,14,False
+2032,12,Sable Dunes Grand Prix,Theo Rahman,Nova Motorsport,15,0,0.02265710947261465,15,False
+2032,12,Sable Dunes Grand Prix,Aryan Park,Solar GP,17,0,0.0060543184978904185,16,False
+2032,12,Sable Dunes Grand Prix,Pieter Diallo,Quantum F1,18,0,0.002034304584444387,17,False
+2032,12,Sable Dunes Grand Prix,Nico Alvarez,Hyperion Motorsport,16,0,0.0017007902768646146,18,False
+2032,12,Sable Dunes Grand Prix,Jack Martinez,Phoenix Racing,19,0,0.0009908420854212,19,False
+2032,12,Sable Dunes Grand Prix,Ivan Ferreira,Quantum F1,20,0,0.0002716212075331081,20,False
+2032,13,Highland Grand Prix,Rafael Choi,Titan Racing,1,0,0.6606422135341128,1,True
+2032,13,Highland Grand Prix,Seojun Andersen,Apex Motorsport,3,0,0.6410853789068592,2,False
+2032,13,Highland Grand Prix,Anders Marino,Solar GP,7,0,0.6242416160330997,3,False
+2032,13,Highland Grand Prix,Aryan Park,Solar GP,8,0,0.4812724709168062,4,False
+2032,13,Highland Grand Prix,Vikram Tanaka,Hyperion Motorsport,6,0,0.4002036067337436,5,False
+2032,13,Highland Grand Prix,Ethan Baranov,Titan Racing,2,1,0.33366848084160017,6,False
+2032,13,Highland Grand Prix,Haruto Kowalski,Vertex Racing,11,0,0.2790570839930758,7,False
+2032,13,Highland Grand Prix,Connor Novikov,Red Falcon Racing,5,0,0.17910042848206387,8,False
+2032,13,Highland Grand Prix,Tariq Karlsson,Nova Motorsport,4,0,0.17208775486020705,9,False
+2032,13,Highland Grand Prix,Bruno Sharma,Vertex Racing,10,0,0.12324919320172502,10,False
+2032,13,Highland Grand Prix,Jack Martinez,Phoenix Racing,12,0,0.12089760879797047,11,False
+2032,13,Highland Grand Prix,Hao Holm,Apex Motorsport,9,0,0.07711493237628805,12,False
+2032,13,Highland Grand Prix,Lucas Pereira,Red Falcon Racing,13,0,0.06925360929646288,13,False
+2032,13,Highland Grand Prix,Pieter Diallo,Quantum F1,15,0,0.05081468595806554,14,False
+2032,13,Highland Grand Prix,Theo Rahman,Nova Motorsport,14,0,0.03123269408168116,15,False
+2032,13,Highland Grand Prix,Magnus Solberg,Phoenix Racing,16,0,0.0007272680225931268,16,False
+2032,13,Highland Grand Prix,Callum Fedorov,Velocity GP,18,0,0.0007039510006010348,17,False
+2032,13,Highland Grand Prix,Matteo Moreau,Velocity GP,19,0,0.0004968396659907164,18,False
+2032,13,Highland Grand Prix,Ivan Ferreira,Quantum F1,17,0,0.0004909952662468331,19,False
+2032,13,Highland Grand Prix,Nico Alvarez,Hyperion Motorsport,20,0,0.00019750554958372854,20,False
+2032,14,Rivermouth Grand Prix,Vikram Tanaka,Hyperion Motorsport,1,0,0.850820038792142,1,True
+2032,14,Rivermouth Grand Prix,Bruno Sharma,Vertex Racing,3,0,0.7270231487117468,2,False
+2032,14,Rivermouth Grand Prix,Haruto Kowalski,Vertex Racing,5,0,0.7065205002745037,3,False
+2032,14,Rivermouth Grand Prix,Anders Marino,Solar GP,7,0,0.6847839513733195,4,False
+2032,14,Rivermouth Grand Prix,Aryan Park,Solar GP,8,0,0.5213283754616855,5,False
+2032,14,Rivermouth Grand Prix,Connor Novikov,Red Falcon Racing,4,0,0.2663949138506098,6,False
+2032,14,Rivermouth Grand Prix,Ethan Baranov,Titan Racing,2,0,0.2508715793976054,7,False
+2032,14,Rivermouth Grand Prix,Pieter Diallo,Quantum F1,10,0,0.19125336144225805,8,False
+2032,14,Rivermouth Grand Prix,Tariq Karlsson,Nova Motorsport,6,1,0.09916502042064232,9,False
+2032,14,Rivermouth Grand Prix,Hao Holm,Apex Motorsport,9,0,0.08848960077980562,10,False
+2032,14,Rivermouth Grand Prix,Jack Martinez,Phoenix Racing,13,0,0.08627354061365639,11,False
+2032,14,Rivermouth Grand Prix,Seojun Andersen,Apex Motorsport,12,0,0.07450185310245779,12,False
+2032,14,Rivermouth Grand Prix,Magnus Solberg,Phoenix Racing,11,0,0.07144618471794441,13,False
+2032,14,Rivermouth Grand Prix,Theo Rahman,Nova Motorsport,14,0,0.03216369865605172,14,False
+2032,14,Rivermouth Grand Prix,Rafael Choi,Titan Racing,15,0,0.009617962013995623,15,False
+2032,14,Rivermouth Grand Prix,Matteo Moreau,Velocity GP,16,0,0.0018936257937751974,16,False
+2032,14,Rivermouth Grand Prix,Lucas Pereira,Red Falcon Racing,17,0,0.0011037339807784224,17,False
+2032,14,Rivermouth Grand Prix,Callum Fedorov,Velocity GP,18,0,0.00079427560047207,18,False
+2032,14,Rivermouth Grand Prix,Nico Alvarez,Hyperion Motorsport,19,0,0.00025745919628954655,19,False
+2032,14,Rivermouth Grand Prix,Ivan Ferreira,Quantum F1,20,0,0.00015075562276730526,20,False
+2032,15,Frostpeak Grand Prix,Jack Martinez,Phoenix Racing,4,0,0.6614487368979213,1,True
+2032,15,Frostpeak Grand Prix,Hao Holm,Apex Motorsport,3,0,0.5621496042452359,2,False
+2032,15,Frostpeak Grand Prix,Haruto Kowalski,Vertex Racing,7,0,0.4903547324490862,3,False
+2032,15,Frostpeak Grand Prix,Seojun Andersen,Apex Motorsport,5,0,0.4140843737883969,4,False
+2032,15,Frostpeak Grand Prix,Aryan Park,Solar GP,9,0,0.3760163371533301,5,False
+2032,15,Frostpeak Grand Prix,Ethan Baranov,Titan Racing,1,0,0.3408355233671616,6,False
+2032,15,Frostpeak Grand Prix,Tariq Karlsson,Nova Motorsport,2,0,0.2747854607774323,7,False
+2032,15,Frostpeak Grand Prix,Anders Marino,Solar GP,13,0,0.2159543744012918,8,False
+2032,15,Frostpeak Grand Prix,Connor Novikov,Red Falcon Racing,6,0,0.13283132670612668,9,False
+2032,15,Frostpeak Grand Prix,Magnus Solberg,Phoenix Racing,8,0,0.11594045502824747,10,False
+2032,15,Frostpeak Grand Prix,Matteo Moreau,Velocity GP,12,0,0.10624503610937465,11,False
+2032,15,Frostpeak Grand Prix,Theo Rahman,Nova Motorsport,10,0,0.0825394154086157,12,False
+2032,15,Frostpeak Grand Prix,Rafael Choi,Titan Racing,11,1,0.047997766700246615,13,False
+2032,15,Frostpeak Grand Prix,Vikram Tanaka,Hyperion Motorsport,14,0,0.03868535439395852,14,False
+2032,15,Frostpeak Grand Prix,Callum Fedorov,Velocity GP,15,0,0.028464084170129432,15,False
+2032,15,Frostpeak Grand Prix,Pieter Diallo,Quantum F1,17,0,0.0024892810151243335,16,False
+2032,15,Frostpeak Grand Prix,Nico Alvarez,Hyperion Motorsport,16,0,0.0013450651653215298,17,False
+2032,15,Frostpeak Grand Prix,Bruno Sharma,Vertex Racing,19,0,0.000734843428667572,18,False
+2032,15,Frostpeak Grand Prix,Ivan Ferreira,Quantum F1,18,0,0.00045579123057593377,19,False
+2032,15,Frostpeak Grand Prix,Lucas Pereira,Red Falcon Racing,20,0,0.00044263908225304253,20,False
+2032,16,Sunbelt Grand Prix,Bruno Sharma,Vertex Racing,3,1,0.6978248608510847,1,True
+2032,16,Sunbelt Grand Prix,Matteo Moreau,Velocity GP,4,0,0.6389834963714905,2,False
+2032,16,Sunbelt Grand Prix,Anders Marino,Solar GP,7,0,0.5998285845554779,3,False
+2032,16,Sunbelt Grand Prix,Rafael Choi,Titan Racing,1,0,0.5069431350543548,4,False
+2032,16,Sunbelt Grand Prix,Connor Novikov,Red Falcon Racing,2,0,0.389703925017809,5,False
+2032,16,Sunbelt Grand Prix,Haruto Kowalski,Vertex Racing,8,0,0.3333316272324528,6,False
+2032,16,Sunbelt Grand Prix,Lucas Pereira,Red Falcon Racing,11,0,0.1361646298844914,7,False
+2032,16,Sunbelt Grand Prix,Tariq Karlsson,Nova Motorsport,5,0,0.07987186158452816,8,False
+2032,16,Sunbelt Grand Prix,Hao Holm,Apex Motorsport,9,0,0.07433510303576463,9,False
+2032,16,Sunbelt Grand Prix,Seojun Andersen,Apex Motorsport,10,0,0.06981307436322935,10,False
+2032,16,Sunbelt Grand Prix,Ethan Baranov,Titan Racing,6,0,0.045922497854479966,11,False
+2032,16,Sunbelt Grand Prix,Jack Martinez,Phoenix Racing,14,0,0.043539944911224725,12,False
+2032,16,Sunbelt Grand Prix,Theo Rahman,Nova Motorsport,13,0,0.03754045764593729,13,False
+2032,16,Sunbelt Grand Prix,Magnus Solberg,Phoenix Racing,12,0,0.03539270481765332,14,False
+2032,16,Sunbelt Grand Prix,Callum Fedorov,Velocity GP,15,0,0.024334173710315588,15,False
+2032,16,Sunbelt Grand Prix,Aryan Park,Solar GP,18,0,0.0020142385887360658,16,False
+2032,16,Sunbelt Grand Prix,Nico Alvarez,Hyperion Motorsport,16,0,0.0008406292459551223,17,False
+2032,16,Sunbelt Grand Prix,Pieter Diallo,Quantum F1,20,0,0.00048301647723428184,18,False
+2032,16,Sunbelt Grand Prix,Ivan Ferreira,Quantum F1,17,0,0.00043976833237785435,19,False
+2032,16,Sunbelt Grand Prix,Vikram Tanaka,Hyperion Motorsport,19,0,0.0003423310164388629,20,False
+2032,17,Obsidian Grand Prix,Anders Marino,Solar GP,4,1,0.867175275785843,1,True
+2032,17,Obsidian Grand Prix,Vikram Tanaka,Hyperion Motorsport,3,0,0.681301036960637,2,False
+2032,17,Obsidian Grand Prix,Haruto Kowalski,Vertex Racing,6,0,0.6145583249950479,3,False
+2032,17,Obsidian Grand Prix,Rafael Choi,Titan Racing,1,0,0.5831651163757631,4,False
+2032,17,Obsidian Grand Prix,Seojun Andersen,Apex Motorsport,5,0,0.442812038484489,5,False
+2032,17,Obsidian Grand Prix,Aryan Park,Solar GP,11,0,0.3673021672012338,6,False
+2032,17,Obsidian Grand Prix,Tariq Karlsson,Nova Motorsport,2,0,0.2940314866090296,7,False
+2032,17,Obsidian Grand Prix,Bruno Sharma,Vertex Racing,7,0,0.2751965352311995,8,False
+2032,17,Obsidian Grand Prix,Jack Martinez,Phoenix Racing,12,0,0.14373726561290262,9,False
+2032,17,Obsidian Grand Prix,Theo Rahman,Nova Motorsport,10,0,0.10325376949981901,10,False
+2032,17,Obsidian Grand Prix,Hao Holm,Apex Motorsport,13,0,0.043658319314298394,11,False
+2032,17,Obsidian Grand Prix,Connor Novikov,Red Falcon Racing,9,0,0.03924308590015666,12,False
+2032,17,Obsidian Grand Prix,Nico Alvarez,Hyperion Motorsport,14,0,0.032006174958245995,13,False
+2032,17,Obsidian Grand Prix,Ethan Baranov,Titan Racing,8,0,0.02661068075342186,14,False
+2032,17,Obsidian Grand Prix,Ivan Ferreira,Quantum F1,15,0,0.01847133411019601,15,False
+2032,17,Obsidian Grand Prix,Pieter Diallo,Quantum F1,17,0,0.0010766964124142358,16,False
+2032,17,Obsidian Grand Prix,Lucas Pereira,Red Falcon Racing,18,0,0.0004855868687683311,17,False
+2032,17,Obsidian Grand Prix,Magnus Solberg,Phoenix Racing,16,0,0.0004566084063191252,18,False
+2032,17,Obsidian Grand Prix,Matteo Moreau,Velocity GP,19,0,0.0003288740733718842,19,False
+2032,17,Obsidian Grand Prix,Callum Fedorov,Velocity GP,20,0,0.00016215601012198292,20,False
+2032,18,Palmgrove Grand Prix,Anders Marino,Solar GP,1,0,0.9515676141124905,1,True
+2032,18,Palmgrove Grand Prix,Seojun Andersen,Apex Motorsport,4,1,0.5406102070589808,2,False
+2032,18,Palmgrove Grand Prix,Hao Holm,Apex Motorsport,3,0,0.5380285750965856,3,False
+2032,18,Palmgrove Grand Prix,Rafael Choi,Titan Racing,2,0,0.47885063005548095,4,False
+2032,18,Palmgrove Grand Prix,Haruto Kowalski,Vertex Racing,8,0,0.4193759867395509,5,False
+2032,18,Palmgrove Grand Prix,Bruno Sharma,Vertex Racing,6,0,0.38899106139831513,6,False
+2032,18,Palmgrove Grand Prix,Jack Martinez,Phoenix Racing,11,0,0.16798666748070815,7,False
+2032,18,Palmgrove Grand Prix,Theo Rahman,Nova Motorsport,9,0,0.12748121468865917,8,False
+2032,18,Palmgrove Grand Prix,Lucas Pereira,Red Falcon Racing,12,0,0.11866380468491984,9,False
+2032,18,Palmgrove Grand Prix,Ethan Baranov,Titan Racing,5,0,0.09017943753486919,10,False
+2032,18,Palmgrove Grand Prix,Magnus Solberg,Phoenix Racing,10,0,0.06206913136207916,11,False
+2032,18,Palmgrove Grand Prix,Matteo Moreau,Velocity GP,14,0,0.06096164798766093,12,False
+2032,18,Palmgrove Grand Prix,Vikram Tanaka,Hyperion Motorsport,13,0,0.0513476842459893,13,False
+2032,18,Palmgrove Grand Prix,Tariq Karlsson,Nova Motorsport,7,0,0.04988183042470157,14,False
+2032,18,Palmgrove Grand Prix,Pieter Diallo,Quantum F1,15,0,0.04777834527859996,15,False
+2032,18,Palmgrove Grand Prix,Aryan Park,Solar GP,17,0,0.003662574078493326,16,False
+2032,18,Palmgrove Grand Prix,Callum Fedorov,Velocity GP,18,0,0.000810440531586262,17,False
+2032,18,Palmgrove Grand Prix,Connor Novikov,Red Falcon Racing,16,0,0.00044853461757802713,18,False
+2032,18,Palmgrove Grand Prix,Ivan Ferreira,Quantum F1,19,0,0.00025023719039392084,19,False
+2032,18,Palmgrove Grand Prix,Nico Alvarez,Hyperion Motorsport,20,0,0.00021451274813578987,20,False
+2032,19,Starling Grand Prix,Hao Holm,Apex Motorsport,1,0,0.7413053042653973,1,True
+2032,19,Starling Grand Prix,Seojun Andersen,Apex Motorsport,2,1,0.6730208190416199,2,False
+2032,19,Starling Grand Prix,Anders Marino,Solar GP,9,0,0.40332155323698105,3,False
+2032,19,Starling Grand Prix,Rafael Choi,Titan Racing,3,0,0.3449576061061249,4,False
+2032,19,Starling Grand Prix,Pieter Diallo,Quantum F1,11,0,0.2622259268254293,5,False
+2032,19,Starling Grand Prix,Lucas Pereira,Red Falcon Racing,8,0,0.2595835118801135,6,False
+2032,19,Starling Grand Prix,Connor Novikov,Red Falcon Racing,5,0,0.2178646940039849,7,False
+2032,19,Starling Grand Prix,Magnus Solberg,Phoenix Racing,7,0,0.18052115728363893,8,False
+2032,19,Starling Grand Prix,Ethan Baranov,Titan Racing,4,0,0.16236371238848357,9,False
+2032,19,Starling Grand Prix,Jack Martinez,Phoenix Racing,12,0,0.1258532964449649,10,False
+2032,19,Starling Grand Prix,Bruno Sharma,Vertex Racing,10,0,0.10354743243842414,11,False
+2032,19,Starling Grand Prix,Matteo Moreau,Velocity GP,13,0,0.09372747209775159,12,False
+2032,19,Starling Grand Prix,Tariq Karlsson,Nova Motorsport,6,0,0.07509256251035658,13,False
+2032,19,Starling Grand Prix,Vikram Tanaka,Hyperion Motorsport,14,0,0.04177609734476491,14,False
+2032,19,Starling Grand Prix,Theo Rahman,Nova Motorsport,15,0,0.028203750054942148,15,False
+2032,19,Starling Grand Prix,Haruto Kowalski,Vertex Racing,16,0,0.003006668577058708,16,False
+2032,19,Starling Grand Prix,Aryan Park,Solar GP,19,0,0.001152320868498449,17,False
+2032,19,Starling Grand Prix,Nico Alvarez,Hyperion Motorsport,17,0,0.0005250784813555129,18,False
+2032,19,Starling Grand Prix,Ivan Ferreira,Quantum F1,18,0,0.00025402436523629265,19,False
+2032,19,Starling Grand Prix,Callum Fedorov,Velocity GP,20,0,0.00021863758177370193,20,False
+2032,20,Verdant Valley Grand Prix,Anders Marino,Solar GP,4,0,0.8714226881187288,1,True
+2032,20,Verdant Valley Grand Prix,Bruno Sharma,Vertex Racing,2,1,0.7831045032163196,2,False
+2032,20,Verdant Valley Grand Prix,Haruto Kowalski,Vertex Racing,5,0,0.7613950845896521,3,False
+2032,20,Verdant Valley Grand Prix,Tariq Karlsson,Nova Motorsport,1,0,0.46452802571041923,4,False
+2032,20,Verdant Valley Grand Prix,Connor Novikov,Red Falcon Racing,3,0,0.4336270878037231,5,False
+2032,20,Verdant Valley Grand Prix,Hao Holm,Apex Motorsport,6,0,0.2960321602836263,6,False
+2032,20,Verdant Valley Grand Prix,Magnus Solberg,Phoenix Racing,7,0,0.2274192449044172,7,False
+2032,20,Verdant Valley Grand Prix,Vikram Tanaka,Hyperion Motorsport,9,0,0.19774621757052524,8,False
+2032,20,Verdant Valley Grand Prix,Nico Alvarez,Hyperion Motorsport,8,0,0.17225635730957933,9,False
+2032,20,Verdant Valley Grand Prix,Theo Rahman,Nova Motorsport,10,0,0.12087771373813296,10,False
+2032,20,Verdant Valley Grand Prix,Jack Martinez,Phoenix Racing,13,0,0.09716362240212899,11,False
+2032,20,Verdant Valley Grand Prix,Seojun Andersen,Apex Motorsport,11,0,0.06690715367140304,12,False
+2032,20,Verdant Valley Grand Prix,Matteo Moreau,Velocity GP,15,0,0.047301551894340384,13,False
+2032,20,Verdant Valley Grand Prix,Rafael Choi,Titan Racing,12,0,0.02534170924843155,14,False
+2032,20,Verdant Valley Grand Prix,Aryan Park,Solar GP,16,0,0.008068218231529933,15,False
+2032,20,Verdant Valley Grand Prix,Ethan Baranov,Titan Racing,14,0,0.006351839270694185,16,False
+2032,20,Verdant Valley Grand Prix,Callum Fedorov,Velocity GP,17,0,0.0016051594572246387,17,False
+2032,20,Verdant Valley Grand Prix,Lucas Pereira,Red Falcon Racing,18,0,0.001477687763256956,18,False
+2032,20,Verdant Valley Grand Prix,Pieter Diallo,Quantum F1,20,0,0.000983647154152842,19,False
+2032,20,Verdant Valley Grand Prix,Ivan Ferreira,Quantum F1,19,0,0.00037723969213095923,20,False
+2032,21,Marble Coast Grand Prix,Nico Alvarez,Hyperion Motorsport,2,0,0.7685962478225655,1,True
+2032,21,Marble Coast Grand Prix,Connor Novikov,Red Falcon Racing,1,1,0.672054705149,2,False
+2032,21,Marble Coast Grand Prix,Hao Holm,Apex Motorsport,3,0,0.6278968934416663,3,False
+2032,21,Marble Coast Grand Prix,Aryan Park,Solar GP,8,0,0.5652987835354699,4,False
+2032,21,Marble Coast Grand Prix,Anders Marino,Solar GP,9,0,0.5083521532689121,5,False
+2032,21,Marble Coast Grand Prix,Seojun Andersen,Apex Motorsport,6,0,0.31417498762545987,6,False
+2032,21,Marble Coast Grand Prix,Haruto Kowalski,Vertex Racing,12,0,0.2989332538669645,7,False
+2032,21,Marble Coast Grand Prix,Ethan Baranov,Titan Racing,4,0,0.2236278380772408,8,False
+2032,21,Marble Coast Grand Prix,Lucas Pereira,Red Falcon Racing,10,0,0.18277263237066932,9,False
+2032,21,Marble Coast Grand Prix,Tariq Karlsson,Nova Motorsport,5,0,0.16846959533996267,10,False
+2032,21,Marble Coast Grand Prix,Pieter Diallo,Quantum F1,13,0,0.16790383758866514,11,False
+2032,21,Marble Coast Grand Prix,Rafael Choi,Titan Racing,7,0,0.15506296970842723,12,False
+2032,21,Marble Coast Grand Prix,Bruno Sharma,Vertex Racing,11,0,0.13703208354658883,13,False
+2032,21,Marble Coast Grand Prix,Vikram Tanaka,Hyperion Motorsport,14,0,0.06660136241153325,14,False
+2032,21,Marble Coast Grand Prix,Magnus Solberg,Phoenix Racing,15,0,0.022056289046129756,15,False
+2032,21,Marble Coast Grand Prix,Matteo Moreau,Velocity GP,16,0,0.003139817723668426,16,False
+2032,21,Marble Coast Grand Prix,Jack Martinez,Phoenix Racing,18,0,0.0013314461950707666,17,False
+2032,21,Marble Coast Grand Prix,Theo Rahman,Nova Motorsport,17,0,0.0012713481673472297,18,False
+2032,21,Marble Coast Grand Prix,Callum Fedorov,Velocity GP,19,0,0.000589465556225379,19,False
+2032,21,Marble Coast Grand Prix,Ivan Ferreira,Quantum F1,20,0,0.0001854152843255842,20,False
+2032,22,Redstone Grand Prix,Hao Holm,Apex Motorsport,1,1,0.7804760004964476,1,True
+2032,22,Redstone Grand Prix,Theo Rahman,Nova Motorsport,3,0,0.710737708471039,2,False
+2032,22,Redstone Grand Prix,Lucas Pereira,Red Falcon Racing,5,0,0.5884768704947096,3,False
+2032,22,Redstone Grand Prix,Callum Fedorov,Velocity GP,6,0,0.4222958681250945,4,False
+2032,22,Redstone Grand Prix,Anders Marino,Solar GP,10,0,0.36059489128197225,5,False
+2032,22,Redstone Grand Prix,Ethan Baranov,Titan Racing,2,0,0.3585672935156407,6,False
+2032,22,Redstone Grand Prix,Tariq Karlsson,Nova Motorsport,4,0,0.18860155498021924,7,False
+2032,22,Redstone Grand Prix,Vikram Tanaka,Hyperion Motorsport,9,0,0.18008584741571282,8,False
+2032,22,Redstone Grand Prix,Haruto Kowalski,Vertex Racing,13,0,0.15878915868017573,9,False
+2032,22,Redstone Grand Prix,Aryan Park,Solar GP,14,0,0.12136739865761426,10,False
+2032,22,Redstone Grand Prix,Bruno Sharma,Vertex Racing,11,0,0.11818110787533974,11,False
+2032,22,Redstone Grand Prix,Connor Novikov,Red Falcon Racing,7,0,0.10009523511415692,12,False
+2032,22,Redstone Grand Prix,Rafael Choi,Titan Racing,8,0,0.08790360163723221,13,False
+2032,22,Redstone Grand Prix,Seojun Andersen,Apex Motorsport,12,0,0.04232102983516587,14,False
+2032,22,Redstone Grand Prix,Magnus Solberg,Phoenix Racing,15,0,0.015506942566025007,15,False
+2032,22,Redstone Grand Prix,Jack Martinez,Phoenix Racing,16,0,0.003907645952527587,16,False
+2032,22,Redstone Grand Prix,Matteo Moreau,Velocity GP,18,0,0.0018291678421445922,17,False
+2032,22,Redstone Grand Prix,Pieter Diallo,Quantum F1,19,0,0.0016099123624129157,18,False
+2032,22,Redstone Grand Prix,Nico Alvarez,Hyperion Motorsport,17,0,0.0013095310855269378,19,False
+2032,22,Redstone Grand Prix,Ivan Ferreira,Quantum F1,20,0,0.0002782340871912621,20,False
+2032,23,Twilight Bay Grand Prix,Anders Marino,Solar GP,5,0,0.8630297726445808,1,True
+2032,23,Twilight Bay Grand Prix,Vikram Tanaka,Hyperion Motorsport,2,0,0.8567977213779133,2,False
+2032,23,Twilight Bay Grand Prix,Hao Holm,Apex Motorsport,1,0,0.7534224224714589,3,False
+2032,23,Twilight Bay Grand Prix,Haruto Kowalski,Vertex Racing,6,0,0.6948146065462195,4,False
+2032,23,Twilight Bay Grand Prix,Seojun Andersen,Apex Motorsport,3,1,0.591257070990379,5,False
+2032,23,Twilight Bay Grand Prix,Theo Rahman,Nova Motorsport,7,0,0.35019690751785776,6,False
+2032,23,Twilight Bay Grand Prix,Matteo Moreau,Velocity GP,11,0,0.24887060911950137,7,False
+2032,23,Twilight Bay Grand Prix,Tariq Karlsson,Nova Motorsport,4,0,0.22268589231260352,8,False
+2032,23,Twilight Bay Grand Prix,Lucas Pereira,Red Falcon Racing,10,0,0.1599868534711204,9,False
+2032,23,Twilight Bay Grand Prix,Aryan Park,Solar GP,15,0,0.1019324495606389,10,False
+2032,23,Twilight Bay Grand Prix,Rafael Choi,Titan Racing,8,0,0.09493955899598724,11,False
+2032,23,Twilight Bay Grand Prix,Bruno Sharma,Vertex Racing,13,0,0.07641479695116997,12,False
+2032,23,Twilight Bay Grand Prix,Callum Fedorov,Velocity GP,14,0,0.06704318630995038,13,False
+2032,23,Twilight Bay Grand Prix,Connor Novikov,Red Falcon Racing,9,0,0.046019270117240836,14,False
+2032,23,Twilight Bay Grand Prix,Ethan Baranov,Titan Racing,12,0,0.016317214907307396,15,False
+2032,23,Twilight Bay Grand Prix,Pieter Diallo,Quantum F1,16,0,0.004719097577474329,16,False
+2032,23,Twilight Bay Grand Prix,Jack Martinez,Phoenix Racing,18,0,0.0014412991201443732,17,False
+2032,23,Twilight Bay Grand Prix,Nico Alvarez,Hyperion Motorsport,17,0,0.0007983277520814621,18,False
+2032,23,Twilight Bay Grand Prix,Magnus Solberg,Phoenix Racing,19,0,0.0002935633557172748,19,False
+2032,23,Twilight Bay Grand Prix,Ivan Ferreira,Quantum F1,20,0,0.00019882198528065178,20,False
+2032,24,Aurora Grand Prix,Anders Marino,Solar GP,4,0,0.8882320664782588,1,True
+2032,24,Aurora Grand Prix,Rafael Choi,Titan Racing,1,1,0.6615119307859672,2,False
+2032,24,Aurora Grand Prix,Hao Holm,Apex Motorsport,2,0,0.6313099568687405,3,False
+2032,24,Aurora Grand Prix,Seojun Andersen,Apex Motorsport,3,0,0.5220770985687612,4,False
+2032,24,Aurora Grand Prix,Pieter Diallo,Quantum F1,7,0,0.5138804411441279,5,False
+2032,24,Aurora Grand Prix,Bruno Sharma,Vertex Racing,6,0,0.41503686739188284,6,False
+2032,24,Aurora Grand Prix,Jack Martinez,Phoenix Racing,9,0,0.25381278254215345,7,False
+2032,24,Aurora Grand Prix,Connor Novikov,Red Falcon Racing,5,0,0.18947490258436936,8,False
+2032,24,Aurora Grand Prix,Lucas Pereira,Red Falcon Racing,10,0,0.15709903881416598,9,False
+2032,24,Aurora Grand Prix,Vikram Tanaka,Hyperion Motorsport,13,0,0.08043254243260192,10,False
+2032,24,Aurora Grand Prix,Nico Alvarez,Hyperion Motorsport,12,0,0.07495016198641623,11,False
+2032,24,Aurora Grand Prix,Tariq Karlsson,Nova Motorsport,8,0,0.04512305823026917,12,False
+2032,24,Aurora Grand Prix,Theo Rahman,Nova Motorsport,15,0,0.029250883688477416,13,False
+2032,24,Aurora Grand Prix,Magnus Solberg,Phoenix Racing,14,0,0.027300957171112618,14,False
+2032,24,Aurora Grand Prix,Ethan Baranov,Titan Racing,11,0,0.02618553017551602,15,False
+2032,24,Aurora Grand Prix,Haruto Kowalski,Vertex Racing,16,0,0.005993103108985384,16,False
+2032,24,Aurora Grand Prix,Aryan Park,Solar GP,18,0,0.003208543450347753,17,False
+2032,24,Aurora Grand Prix,Callum Fedorov,Velocity GP,17,0,0.001530650338219754,18,False
+2032,24,Aurora Grand Prix,Matteo Moreau,Velocity GP,19,0,0.0009070310006376237,19,False
+2032,24,Aurora Grand Prix,Ivan Ferreira,Quantum F1,20,0,0.00020593887593669584,20,False
+2033,1,Grand Prix of Solaria,Rohan Jung,Apex Motorsport,1,0,0.923764605648638,1,True
+2033,1,Grand Prix of Solaria,Julien Farouk,Red Falcon Racing,3,0,0.7454979417621758,2,False
+2033,1,Grand Prix of Solaria,Nico Suzuki,Titan Racing,2,1,0.5860199209872687,3,False
+2033,1,Grand Prix of Solaria,Pieter Diallo,Solar GP,8,0,0.5143850171987863,4,False
+2033,1,Grand Prix of Solaria,Henrik Schmidt,Quantum F1,11,0,0.40662635100482514,5,False
+2033,1,Grand Prix of Solaria,Ricardo Martinez,Nova Motorsport,4,0,0.3913362812180387,6,False
+2033,1,Grand Prix of Solaria,Andrej Farouk,Red Falcon Racing,5,0,0.351753402239386,7,False
+2033,1,Grand Prix of Solaria,Anders Karlsson,Titan Racing,9,0,0.2568142143429551,8,False
+2033,1,Grand Prix of Solaria,Nico Alvarez,Solar GP,10,0,0.1892031321646208,9,False
+2033,1,Grand Prix of Solaria,Junho Novak,Apex Motorsport,6,0,0.10846041074262702,10,False
+2033,1,Grand Prix of Solaria,Miles Park,Velocity GP,13,0,0.07132899581324843,11,False
+2033,1,Grand Prix of Solaria,Andrej Diallo,Nova Motorsport,7,0,0.04858753074883966,12,False
+2033,1,Grand Prix of Solaria,Yuri Bernard,Vertex Racing,14,0,0.03238843812751872,13,False
+2033,1,Grand Prix of Solaria,Noah Suzuki,Vertex Racing,12,0,0.022450811489218188,14,False
+2033,1,Grand Prix of Solaria,Henrik Suzuki,Velocity GP,16,0,0.018958197918473054,15,False
+2033,1,Grand Prix of Solaria,Fernando Rossi,Hyperion Motorsport,15,0,0.009651117351883103,16,False
+2033,1,Grand Prix of Solaria,Rafael Bernard,Quantum F1,17,0,0.0008827917823765425,17,False
+2033,1,Grand Prix of Solaria,Logan Van Dijk,Hyperion Motorsport,18,0,0.0008105749615158424,18,False
+2033,1,Grand Prix of Solaria,Omar Sato,Phoenix Racing,19,0,4.623353713269713e-05,19,False
+2033,1,Grand Prix of Solaria,Mason Petrov,Phoenix Racing,20,0,3.578287980613672e-05,20,False
+2033,2,Northlight Grand Prix,Pieter Diallo,Solar GP,1,0,0.9680140546236271,1,True
+2033,2,Northlight Grand Prix,Rohan Jung,Apex Motorsport,2,1,0.930549025464671,2,False
+2033,2,Northlight Grand Prix,Ricardo Martinez,Nova Motorsport,3,0,0.6118636081939824,3,False
+2033,2,Northlight Grand Prix,Andrej Farouk,Red Falcon Racing,4,0,0.5572835621782415,4,False
+2033,2,Northlight Grand Prix,Julien Farouk,Red Falcon Racing,7,0,0.4831375138617141,5,False
+2033,2,Northlight Grand Prix,Anders Karlsson,Titan Racing,8,0,0.4688160178639574,6,False
+2033,2,Northlight Grand Prix,Nico Suzuki,Titan Racing,5,0,0.3296554958124513,7,False
+2033,2,Northlight Grand Prix,Miles Park,Velocity GP,10,0,0.19945431489680052,8,False
+2033,2,Northlight Grand Prix,Junho Novak,Apex Motorsport,6,0,0.16753744217396904,9,False
+2033,2,Northlight Grand Prix,Nico Alvarez,Solar GP,14,0,0.13446670350976922,10,False
+2033,2,Northlight Grand Prix,Yuri Bernard,Vertex Racing,13,0,0.07024902689746411,11,False
+2033,2,Northlight Grand Prix,Fernando Rossi,Hyperion Motorsport,12,0,0.04580797543149647,12,False
+2033,2,Northlight Grand Prix,Henrik Suzuki,Velocity GP,16,0,0.03781418067314281,13,False
+2033,2,Northlight Grand Prix,Andrej Diallo,Nova Motorsport,9,0,0.03248825171236063,14,False
+2033,2,Northlight Grand Prix,Omar Sato,Phoenix Racing,11,0,0.028408717817652283,15,False
+2033,2,Northlight Grand Prix,Noah Suzuki,Vertex Racing,15,0,0.010759544711998626,16,False
+2033,2,Northlight Grand Prix,Logan Van Dijk,Hyperion Motorsport,17,0,0.002824583688585144,17,False
+2033,2,Northlight Grand Prix,Henrik Schmidt,Quantum F1,20,0,0.0023448857108515435,18,False
+2033,2,Northlight Grand Prix,Rafael Bernard,Quantum F1,19,0,0.0008395780556512175,19,False
+2033,2,Northlight Grand Prix,Mason Petrov,Phoenix Racing,18,0,0.00020000671719692332,20,False
+2033,3,Meridian Grand Prix,Anders Karlsson,Titan Racing,2,0,0.9000156526831289,1,True
+2033,3,Meridian Grand Prix,Rohan Jung,Apex Motorsport,3,0,0.8579006969220436,2,False
+2033,3,Meridian Grand Prix,Miles Park,Velocity GP,5,0,0.6548152525875496,3,False
+2033,3,Meridian Grand Prix,Henrik Suzuki,Velocity GP,12,0,0.6341448614622119,4,False
+2033,3,Meridian Grand Prix,Junho Novak,Apex Motorsport,1,1,0.5785944224274614,5,False
+2033,3,Meridian Grand Prix,Julien Farouk,Red Falcon Racing,7,0,0.4455379970257861,6,False
+2033,3,Meridian Grand Prix,Pieter Diallo,Solar GP,10,0,0.40627124674834764,7,False
+2033,3,Meridian Grand Prix,Yuri Bernard,Vertex Racing,6,0,0.4002703805096828,8,False
+2033,3,Meridian Grand Prix,Nico Alvarez,Solar GP,11,0,0.32227688409636807,9,False
+2033,3,Meridian Grand Prix,Andrej Diallo,Nova Motorsport,4,0,0.19798120907232655,10,False
+2033,3,Meridian Grand Prix,Ricardo Martinez,Nova Motorsport,8,0,0.16286370729413666,11,False
+2033,3,Meridian Grand Prix,Fernando Rossi,Hyperion Motorsport,9,0,0.07499222314763655,12,False
+2033,3,Meridian Grand Prix,Logan Van Dijk,Hyperion Motorsport,14,0,0.07420146121560878,13,False
+2033,3,Meridian Grand Prix,Andrej Farouk,Red Falcon Racing,13,0,0.04336377008047252,14,False
+2033,3,Meridian Grand Prix,Nico Suzuki,Titan Racing,15,0,0.012217816554070112,15,False
+2033,3,Meridian Grand Prix,Henrik Schmidt,Quantum F1,18,0,0.006406752435701149,16,False
+2033,3,Meridian Grand Prix,Rafael Bernard,Quantum F1,19,0,0.000827095440555706,17,False
+2033,3,Meridian Grand Prix,Noah Suzuki,Vertex Racing,16,0,0.000699457580810277,18,False
+2033,3,Meridian Grand Prix,Omar Sato,Phoenix Racing,17,0,0.0002397846125845584,19,False
+2033,3,Meridian Grand Prix,Mason Petrov,Phoenix Racing,20,0,8.771082071482498e-05,20,False
+2033,4,Desert Bloom Grand Prix,Rohan Jung,Apex Motorsport,1,1,0.9193932463247543,1,True
+2033,4,Desert Bloom Grand Prix,Henrik Suzuki,Velocity GP,9,0,0.7735846522879016,2,False
+2033,4,Desert Bloom Grand Prix,Nico Alvarez,Solar GP,5,0,0.7433607406792001,3,False
+2033,4,Desert Bloom Grand Prix,Ricardo Martinez,Nova Motorsport,2,0,0.6807611351731357,4,False
+2033,4,Desert Bloom Grand Prix,Rafael Bernard,Quantum F1,6,0,0.45616151292399726,5,False
+2033,4,Desert Bloom Grand Prix,Andrej Diallo,Nova Motorsport,3,0,0.2780238938155394,6,False
+2033,4,Desert Bloom Grand Prix,Andrej Farouk,Red Falcon Racing,7,0,0.22194133136779695,7,False
+2033,4,Desert Bloom Grand Prix,Junho Novak,Apex Motorsport,4,0,0.1947930364427849,8,False
+2033,4,Desert Bloom Grand Prix,Miles Park,Velocity GP,10,0,0.17910507760000377,9,False
+2033,4,Desert Bloom Grand Prix,Yuri Bernard,Vertex Racing,11,0,0.1278949328370351,10,False
+2033,4,Desert Bloom Grand Prix,Anders Karlsson,Titan Racing,14,0,0.09375914687532166,11,False
+2033,4,Desert Bloom Grand Prix,Julien Farouk,Red Falcon Racing,15,0,0.045887362964428025,12,False
+2033,4,Desert Bloom Grand Prix,Omar Sato,Phoenix Racing,8,0,0.04167370628341681,13,False
+2033,4,Desert Bloom Grand Prix,Noah Suzuki,Vertex Racing,12,0,0.02801512921756491,14,False
+2033,4,Desert Bloom Grand Prix,Nico Suzuki,Titan Racing,13,0,0.02674542127994234,15,False
+2033,4,Desert Bloom Grand Prix,Pieter Diallo,Solar GP,16,0,0.011521642307388027,16,False
+2033,4,Desert Bloom Grand Prix,Henrik Schmidt,Quantum F1,20,0,0.0027562844777793962,17,False
+2033,4,Desert Bloom Grand Prix,Logan Van Dijk,Hyperion Motorsport,19,0,0.0011860308610975793,18,False
+2033,4,Desert Bloom Grand Prix,Fernando Rossi,Hyperion Motorsport,17,0,0.0006174723260851645,19,False
+2033,4,Desert Bloom Grand Prix,Mason Petrov,Phoenix Racing,18,0,0.00020397134485758105,20,False
+2033,5,Crimson Bay Grand Prix,Rohan Jung,Apex Motorsport,1,0,0.9208215835334357,1,True
+2033,5,Crimson Bay Grand Prix,Anders Karlsson,Titan Racing,3,0,0.8778814840678711,2,False
+2033,5,Crimson Bay Grand Prix,Pieter Diallo,Solar GP,6,0,0.8118830633896739,3,False
+2033,5,Crimson Bay Grand Prix,Julien Farouk,Red Falcon Racing,5,0,0.7063579948867474,4,False
+2033,5,Crimson Bay Grand Prix,Nico Suzuki,Titan Racing,4,1,0.47721584451415716,5,False
+2033,5,Crimson Bay Grand Prix,Junho Novak,Apex Motorsport,2,0,0.4324052698889096,6,False
+2033,5,Crimson Bay Grand Prix,Henrik Schmidt,Quantum F1,13,0,0.3804503344368381,7,False
+2033,5,Crimson Bay Grand Prix,Nico Alvarez,Solar GP,10,0,0.3450737402306396,8,False
+2033,5,Crimson Bay Grand Prix,Yuri Bernard,Vertex Racing,8,0,0.2691730704027391,9,False
+2033,5,Crimson Bay Grand Prix,Andrej Farouk,Red Falcon Racing,9,0,0.1497608368326008,10,False
+2033,5,Crimson Bay Grand Prix,Logan Van Dijk,Hyperion Motorsport,14,0,0.10697259173035514,11,False
+2033,5,Crimson Bay Grand Prix,Ricardo Martinez,Nova Motorsport,12,0,0.0906416799333239,12,False
+2033,5,Crimson Bay Grand Prix,Fernando Rossi,Hyperion Motorsport,11,0,0.09010446805569981,13,False
+2033,5,Crimson Bay Grand Prix,Andrej Diallo,Nova Motorsport,7,0,0.0866410872365995,14,False
+2033,5,Crimson Bay Grand Prix,Henrik Suzuki,Velocity GP,17,0,0.01753623961703309,15,False
+2033,5,Crimson Bay Grand Prix,Mason Petrov,Phoenix Racing,15,0,0.00814722181925769,16,False
+2033,5,Crimson Bay Grand Prix,Rafael Bernard,Quantum F1,18,0,0.000883187945970877,17,False
+2033,5,Crimson Bay Grand Prix,Noah Suzuki,Vertex Racing,16,0,0.0005374873278097849,18,False
+2033,5,Crimson Bay Grand Prix,Miles Park,Velocity GP,20,0,0.0005347404413201846,19,False
+2033,5,Crimson Bay Grand Prix,Omar Sato,Phoenix Racing,19,0,7.822379395748622e-05,20,False
+2033,6,Silverwind Grand Prix,Rohan Jung,Apex Motorsport,2,0,0.8697484660353854,1,True
+2033,6,Silverwind Grand Prix,Nico Alvarez,Solar GP,5,0,0.792106430593342,2,False
+2033,6,Silverwind Grand Prix,Pieter Diallo,Solar GP,6,0,0.7878449687649105,3,False
+2033,6,Silverwind Grand Prix,Julien Farouk,Red Falcon Racing,4,0,0.7693956923267534,4,False
+2033,6,Silverwind Grand Prix,Andrej Diallo,Nova Motorsport,1,0,0.5117695463899877,5,False
+2033,6,Silverwind Grand Prix,Junho Novak,Apex Motorsport,3,1,0.34539065985681894,6,False
+2033,6,Silverwind Grand Prix,Anders Karlsson,Titan Racing,9,0,0.3318383250458483,7,False
+2033,6,Silverwind Grand Prix,Logan Van Dijk,Hyperion Motorsport,10,0,0.20104685473163214,8,False
+2033,6,Silverwind Grand Prix,Andrej Farouk,Red Falcon Racing,8,0,0.17928250529617532,9,False
+2033,6,Silverwind Grand Prix,Yuri Bernard,Vertex Racing,11,0,0.15735937347547876,10,False
+2033,6,Silverwind Grand Prix,Nico Suzuki,Titan Racing,7,0,0.157016714565832,11,False
+2033,6,Silverwind Grand Prix,Miles Park,Velocity GP,13,0,0.14689386563074333,12,False
+2033,6,Silverwind Grand Prix,Fernando Rossi,Hyperion Motorsport,12,0,0.05026956417811798,13,False
+2033,6,Silverwind Grand Prix,Ricardo Martinez,Nova Motorsport,14,0,0.0373210537443922,14,False
+2033,6,Silverwind Grand Prix,Henrik Suzuki,Velocity GP,17,0,0.023938786504319385,15,False
+2033,6,Silverwind Grand Prix,Henrik Schmidt,Quantum F1,16,0,0.012485792279574236,16,False
+2033,6,Silverwind Grand Prix,Noah Suzuki,Vertex Racing,15,0,0.012389473936470176,17,False
+2033,6,Silverwind Grand Prix,Rafael Bernard,Quantum F1,19,0,0.0007018045435743888,18,False
+2033,6,Silverwind Grand Prix,Omar Sato,Phoenix Racing,18,0,0.00013936911160452993,19,False
+2033,6,Silverwind Grand Prix,Mason Petrov,Phoenix Racing,20,0,7.173707746173277e-05,20,False
+2033,7,Copper Hills Grand Prix,Rohan Jung,Apex Motorsport,1,1,0.8370976625465082,1,True
+2033,7,Copper Hills Grand Prix,Julien Farouk,Red Falcon Racing,3,0,0.7150716891895922,2,False
+2033,7,Copper Hills Grand Prix,Andrej Farouk,Red Falcon Racing,2,0,0.6170083151936061,3,False
+2033,7,Copper Hills Grand Prix,Henrik Suzuki,Velocity GP,12,0,0.5776607424567236,4,False
+2033,7,Copper Hills Grand Prix,Miles Park,Velocity GP,5,0,0.5515024950986829,5,False
+2033,7,Copper Hills Grand Prix,Anders Karlsson,Titan Racing,6,0,0.4777661546051972,6,False
+2033,7,Copper Hills Grand Prix,Pieter Diallo,Solar GP,9,0,0.34295876405578396,7,False
+2033,7,Copper Hills Grand Prix,Andrej Diallo,Nova Motorsport,4,0,0.13348196972085166,8,False
+2033,7,Copper Hills Grand Prix,Noah Suzuki,Vertex Racing,7,0,0.08396708988438453,9,False
+2033,7,Copper Hills Grand Prix,Ricardo Martinez,Nova Motorsport,11,0,0.07179632673912059,10,False
+2033,7,Copper Hills Grand Prix,Nico Suzuki,Titan Racing,8,0,0.06724654690103588,11,False
+2033,7,Copper Hills Grand Prix,Rafael Bernard,Quantum F1,13,0,0.05484525063402436,12,False
+2033,7,Copper Hills Grand Prix,Logan Van Dijk,Hyperion Motorsport,15,0,0.03576218749115373,13,False
+2033,7,Copper Hills Grand Prix,Yuri Bernard,Vertex Racing,14,0,0.02982844297041364,14,False
+2033,7,Copper Hills Grand Prix,Junho Novak,Apex Motorsport,10,0,0.009930643293680569,15,False
+2033,7,Copper Hills Grand Prix,Henrik Schmidt,Quantum F1,18,0,0.001908407740278522,16,False
+2033,7,Copper Hills Grand Prix,Nico Alvarez,Solar GP,20,0,0.0003852116679438931,17,False
+2033,7,Copper Hills Grand Prix,Fernando Rossi,Hyperion Motorsport,16,0,0.00031061438601169523,18,False
+2033,7,Copper Hills Grand Prix,Mason Petrov,Phoenix Racing,17,0,9.544286548709493e-05,19,False
+2033,7,Copper Hills Grand Prix,Omar Sato,Phoenix Racing,19,0,3.3410591117771316e-05,20,False
+2033,8,Monsoon Coast Grand Prix,Rohan Jung,Apex Motorsport,1,0,0.8889779275178942,1,True
+2033,8,Monsoon Coast Grand Prix,Anders Karlsson,Titan Racing,3,0,0.8558504348935729,2,False
+2033,8,Monsoon Coast Grand Prix,Yuri Bernard,Vertex Racing,2,1,0.7987855833172529,3,False
+2033,8,Monsoon Coast Grand Prix,Pieter Diallo,Solar GP,6,0,0.7933113008623764,4,False
+2033,8,Monsoon Coast Grand Prix,Andrej Farouk,Red Falcon Racing,5,0,0.4387761728288673,5,False
+2033,8,Monsoon Coast Grand Prix,Nico Suzuki,Titan Racing,4,0,0.4027102641576525,6,False
+2033,8,Monsoon Coast Grand Prix,Nico Alvarez,Solar GP,11,0,0.3716953851796146,7,False
+2033,8,Monsoon Coast Grand Prix,Julien Farouk,Red Falcon Racing,8,0,0.3514895956778142,8,False
+2033,8,Monsoon Coast Grand Prix,Miles Park,Velocity GP,10,0,0.21232679841540522,9,False
+2033,8,Monsoon Coast Grand Prix,Henrik Schmidt,Quantum F1,15,0,0.1755521521557827,10,False
+2033,8,Monsoon Coast Grand Prix,Andrej Diallo,Nova Motorsport,7,0,0.07883657498525523,11,False
+2033,8,Monsoon Coast Grand Prix,Fernando Rossi,Hyperion Motorsport,13,0,0.03662851012782704,12,False
+2033,8,Monsoon Coast Grand Prix,Junho Novak,Apex Motorsport,9,0,0.024888890788581846,13,False
+2033,8,Monsoon Coast Grand Prix,Mason Petrov,Phoenix Racing,12,0,0.023709415642944133,14,False
+2033,8,Monsoon Coast Grand Prix,Henrik Suzuki,Velocity GP,17,0,0.020357669293415547,15,False
+2033,8,Monsoon Coast Grand Prix,Noah Suzuki,Vertex Racing,14,0,0.019689202883717002,16,False
+2033,8,Monsoon Coast Grand Prix,Ricardo Martinez,Nova Motorsport,16,0,0.0012444634161333165,17,False
+2033,8,Monsoon Coast Grand Prix,Logan Van Dijk,Hyperion Motorsport,19,0,0.0008537055036469363,18,False
+2033,8,Monsoon Coast Grand Prix,Rafael Bernard,Quantum F1,18,0,0.0008193903275246736,19,False
+2033,8,Monsoon Coast Grand Prix,Omar Sato,Phoenix Racing,20,0,4.8941913888186004e-05,20,False
+2033,9,Iron Harbor Grand Prix,Julien Farouk,Red Falcon Racing,1,0,0.9238563652661849,1,True
+2033,9,Iron Harbor Grand Prix,Anders Karlsson,Titan Racing,3,0,0.872599950759418,2,False
+2033,9,Iron Harbor Grand Prix,Rohan Jung,Apex Motorsport,2,0,0.8584610480864074,3,False
+2033,9,Iron Harbor Grand Prix,Henrik Suzuki,Velocity GP,11,0,0.7899215208878071,4,False
+2033,9,Iron Harbor Grand Prix,Nico Alvarez,Solar GP,7,0,0.6620070064218297,5,False
+2033,9,Iron Harbor Grand Prix,Yuri Bernard,Vertex Racing,5,0,0.5236120887862569,6,False
+2033,9,Iron Harbor Grand Prix,Pieter Diallo,Solar GP,10,0,0.4233661998986667,7,False
+2033,9,Iron Harbor Grand Prix,Andrej Farouk,Red Falcon Racing,6,0,0.3936156657714664,8,False
+2033,9,Iron Harbor Grand Prix,Junho Novak,Apex Motorsport,4,1,0.22109764621282946,9,False
+2033,9,Iron Harbor Grand Prix,Henrik Schmidt,Quantum F1,15,0,0.18949296963459822,10,False
+2033,9,Iron Harbor Grand Prix,Fernando Rossi,Hyperion Motorsport,8,0,0.13873416517282086,11,False
+2033,9,Iron Harbor Grand Prix,Nico Suzuki,Titan Racing,9,0,0.10056366416223987,12,False
+2033,9,Iron Harbor Grand Prix,Ricardo Martinez,Nova Motorsport,13,0,0.06307891502492426,13,False
+2033,9,Iron Harbor Grand Prix,Andrej Diallo,Nova Motorsport,12,0,0.020636181227395394,14,False
+2033,9,Iron Harbor Grand Prix,Noah Suzuki,Vertex Racing,14,0,0.020277272513510927,15,False
+2033,9,Iron Harbor Grand Prix,Rafael Bernard,Quantum F1,16,0,0.004935392757339657,16,False
+2033,9,Iron Harbor Grand Prix,Logan Van Dijk,Hyperion Motorsport,18,0,0.002982344531737405,17,False
+2033,9,Iron Harbor Grand Prix,Miles Park,Velocity GP,19,0,0.002359356075164554,18,False
+2033,9,Iron Harbor Grand Prix,Omar Sato,Phoenix Racing,17,0,0.00044609793598086964,19,False
+2033,9,Iron Harbor Grand Prix,Mason Petrov,Phoenix Racing,20,0,0.00016730048076443206,20,False
+2033,10,Golden Delta Grand Prix,Nico Alvarez,Solar GP,2,0,0.8932918729485538,1,True
+2033,10,Golden Delta Grand Prix,Rohan Jung,Apex Motorsport,1,1,0.8668968288493858,2,False
+2033,10,Golden Delta Grand Prix,Julien Farouk,Red Falcon Racing,5,0,0.5820651746581033,3,False
+2033,10,Golden Delta Grand Prix,Anders Karlsson,Titan Racing,6,0,0.5681426523418563,4,False
+2033,10,Golden Delta Grand Prix,Pieter Diallo,Solar GP,8,0,0.5235608525051543,5,False
+2033,10,Golden Delta Grand Prix,Yuri Bernard,Vertex Racing,4,0,0.5067718211954616,6,False
+2033,10,Golden Delta Grand Prix,Junho Novak,Apex Motorsport,3,0,0.1686097734476837,7,False
+2033,10,Golden Delta Grand Prix,Logan Van Dijk,Hyperion Motorsport,12,0,0.12138679997595431,8,False
+2033,10,Golden Delta Grand Prix,Henrik Schmidt,Quantum F1,15,0,0.118564858771819,9,False
+2033,10,Golden Delta Grand Prix,Nico Suzuki,Titan Racing,7,0,0.11747869498302975,10,False
+2033,10,Golden Delta Grand Prix,Miles Park,Velocity GP,13,0,0.08861136729463534,11,False
+2033,10,Golden Delta Grand Prix,Ricardo Martinez,Nova Motorsport,10,0,0.07928666698618574,12,False
+2033,10,Golden Delta Grand Prix,Andrej Farouk,Red Falcon Racing,11,0,0.07759982637455418,13,False
+2033,10,Golden Delta Grand Prix,Andrej Diallo,Nova Motorsport,9,0,0.0288384383725953,14,False
+2033,10,Golden Delta Grand Prix,Fernando Rossi,Hyperion Motorsport,14,0,0.014555349587413731,15,False
+2033,10,Golden Delta Grand Prix,Henrik Suzuki,Velocity GP,19,0,0.011227639097778807,16,False
+2033,10,Golden Delta Grand Prix,Rafael Bernard,Quantum F1,16,0,0.0027250840563261213,17,False
+2033,10,Golden Delta Grand Prix,Noah Suzuki,Vertex Racing,17,0,0.00047111593585981453,18,False
+2033,10,Golden Delta Grand Prix,Mason Petrov,Phoenix Racing,18,0,0.00017861962371583354,19,False
+2033,10,Golden Delta Grand Prix,Omar Sato,Phoenix Racing,20,0,6.847277990109152e-05,20,False
+2033,11,Azure Coast Grand Prix,Rohan Jung,Apex Motorsport,1,0,0.8457905847054188,1,True
+2033,11,Azure Coast Grand Prix,Nico Alvarez,Solar GP,6,0,0.6341039863804137,2,False
+2033,11,Azure Coast Grand Prix,Andrej Farouk,Red Falcon Racing,4,0,0.48622382688737126,3,False
+2033,11,Azure Coast Grand Prix,Nico Suzuki,Titan Racing,3,0,0.47254750784799293,4,False
+2033,11,Azure Coast Grand Prix,Ricardo Martinez,Nova Motorsport,5,0,0.4078583199908939,5,False
+2033,11,Azure Coast Grand Prix,Pieter Diallo,Solar GP,12,0,0.3347071557756156,6,False
+2033,11,Azure Coast Grand Prix,Julien Farouk,Red Falcon Racing,11,0,0.2424821499758593,7,False
+2033,11,Azure Coast Grand Prix,Miles Park,Velocity GP,9,0,0.22629190504717084,8,False
+2033,11,Azure Coast Grand Prix,Junho Novak,Apex Motorsport,2,0,0.21804423471404052,9,False
+2033,11,Azure Coast Grand Prix,Logan Van Dijk,Hyperion Motorsport,13,0,0.10770422725732659,10,False
+2033,11,Azure Coast Grand Prix,Rafael Bernard,Quantum F1,14,0,0.06228573375495804,11,False
+2033,11,Azure Coast Grand Prix,Andrej Diallo,Nova Motorsport,7,0,0.05937848429498654,12,False
+2033,11,Azure Coast Grand Prix,Omar Sato,Phoenix Racing,8,1,0.044508819461886326,13,False
+2033,11,Azure Coast Grand Prix,Fernando Rossi,Hyperion Motorsport,10,0,0.04277875532174641,14,False
+2033,11,Azure Coast Grand Prix,Yuri Bernard,Vertex Racing,15,0,0.023175740272656776,15,False
+2033,11,Azure Coast Grand Prix,Henrik Suzuki,Velocity GP,19,0,0.0031214494973183684,16,False
+2033,11,Azure Coast Grand Prix,Henrik Schmidt,Quantum F1,18,0,0.0017569338064438568,17,False
+2033,11,Azure Coast Grand Prix,Anders Karlsson,Titan Racing,16,0,0.0014804078280561614,18,False
+2033,11,Azure Coast Grand Prix,Noah Suzuki,Vertex Racing,17,0,0.00013422550994005996,19,False
+2033,11,Azure Coast Grand Prix,Mason Petrov,Phoenix Racing,20,0,2.2432215596199356e-05,20,False
+2033,12,Sable Dunes Grand Prix,Rohan Jung,Apex Motorsport,1,0,0.8985695546253569,1,True
+2033,12,Sable Dunes Grand Prix,Julien Farouk,Red Falcon Racing,3,0,0.8605371239088596,2,False
+2033,12,Sable Dunes Grand Prix,Miles Park,Velocity GP,5,0,0.7069922654426469,3,False
+2033,12,Sable Dunes Grand Prix,Anders Karlsson,Titan Racing,6,0,0.6624379871337078,4,False
+2033,12,Sable Dunes Grand Prix,Yuri Bernard,Vertex Racing,4,0,0.6182735294948368,5,False
+2033,12,Sable Dunes Grand Prix,Nico Alvarez,Solar GP,11,0,0.3716440767603009,6,False
+2033,12,Sable Dunes Grand Prix,Junho Novak,Apex Motorsport,2,1,0.33819975453101064,7,False
+2033,12,Sable Dunes Grand Prix,Ricardo Martinez,Nova Motorsport,7,0,0.3121892356228768,8,False
+2033,12,Sable Dunes Grand Prix,Pieter Diallo,Solar GP,13,0,0.2948370606315688,9,False
+2033,12,Sable Dunes Grand Prix,Nico Suzuki,Titan Racing,8,0,0.13859262916443973,10,False
+2033,12,Sable Dunes Grand Prix,Andrej Farouk,Red Falcon Racing,12,0,0.08039042332534059,11,False
+2033,12,Sable Dunes Grand Prix,Fernando Rossi,Hyperion Motorsport,10,0,0.0692733009055503,12,False
+2033,12,Sable Dunes Grand Prix,Henrik Suzuki,Velocity GP,16,0,0.05199813809302946,13,False
+2033,12,Sable Dunes Grand Prix,Rafael Bernard,Quantum F1,15,0,0.0474209874377144,14,False
+2033,12,Sable Dunes Grand Prix,Andrej Diallo,Nova Motorsport,9,0,0.04461530007273744,15,False
+2033,12,Sable Dunes Grand Prix,Henrik Schmidt,Quantum F1,17,0,0.01220079288124524,16,False
+2033,12,Sable Dunes Grand Prix,Omar Sato,Phoenix Racing,14,0,0.006732843442287058,17,False
+2033,12,Sable Dunes Grand Prix,Logan Van Dijk,Hyperion Motorsport,20,0,0.001008650544387847,18,False
+2033,12,Sable Dunes Grand Prix,Noah Suzuki,Vertex Racing,19,0,0.00026859480168583044,19,False
+2033,12,Sable Dunes Grand Prix,Mason Petrov,Phoenix Racing,18,0,0.00026726790953120053,20,False
+2033,13,Highland Grand Prix,Rohan Jung,Apex Motorsport,1,0,0.8979799500858481,1,True
+2033,13,Highland Grand Prix,Julien Farouk,Red Falcon Racing,3,1,0.8502808197910445,2,False
+2033,13,Highland Grand Prix,Anders Karlsson,Titan Racing,4,0,0.8021169128282474,3,False
+2033,13,Highland Grand Prix,Henrik Suzuki,Velocity GP,11,0,0.7643108784656668,4,False
+2033,13,Highland Grand Prix,Yuri Bernard,Vertex Racing,6,0,0.38936605904531324,5,False
+2033,13,Highland Grand Prix,Nico Suzuki,Titan Racing,5,0,0.35318585202714475,6,False
+2033,13,Highland Grand Prix,Rafael Bernard,Quantum F1,8,0,0.2849231246221049,7,False
+2033,13,Highland Grand Prix,Nico Alvarez,Solar GP,10,0,0.27707534806169043,8,False
+2033,13,Highland Grand Prix,Pieter Diallo,Solar GP,13,0,0.24911071657146874,9,False
+2033,13,Highland Grand Prix,Junho Novak,Apex Motorsport,2,0,0.24709252930596856,10,False
+2033,13,Highland Grand Prix,Miles Park,Velocity GP,12,0,0.16853424891691343,11,False
+2033,13,Highland Grand Prix,Andrej Farouk,Red Falcon Racing,9,0,0.13537665889233733,12,False
+2033,13,Highland Grand Prix,Andrej Diallo,Nova Motorsport,7,0,0.10050072022872135,13,False
+2033,13,Highland Grand Prix,Logan Van Dijk,Hyperion Motorsport,14,0,0.06561083242722524,14,False
+2033,13,Highland Grand Prix,Ricardo Martinez,Nova Motorsport,15,0,0.024145579315732402,15,False
+2033,13,Highland Grand Prix,Henrik Schmidt,Quantum F1,20,0,0.0030344926305035363,16,False
+2033,13,Highland Grand Prix,Fernando Rossi,Hyperion Motorsport,16,0,0.001111778030159943,17,False
+2033,13,Highland Grand Prix,Noah Suzuki,Vertex Racing,17,0,0.000566022212860245,18,False
+2033,13,Highland Grand Prix,Mason Petrov,Phoenix Racing,19,0,0.00015665735571688118,19,False
+2033,13,Highland Grand Prix,Omar Sato,Phoenix Racing,18,0,0.00013862556332424548,20,False
+2033,14,Rivermouth Grand Prix,Rohan Jung,Apex Motorsport,1,1,0.8792388566695701,1,True
+2033,14,Rivermouth Grand Prix,Nico Alvarez,Solar GP,3,0,0.8694741790365144,2,False
+2033,14,Rivermouth Grand Prix,Pieter Diallo,Solar GP,5,0,0.8232663823719113,3,False
+2033,14,Rivermouth Grand Prix,Miles Park,Velocity GP,4,0,0.7539935846013796,4,False
+2033,14,Rivermouth Grand Prix,Anders Karlsson,Titan Racing,6,0,0.5959352436848991,5,False
+2033,14,Rivermouth Grand Prix,Henrik Suzuki,Velocity GP,14,0,0.484094498587479,6,False
+2033,14,Rivermouth Grand Prix,Henrik Schmidt,Quantum F1,13,0,0.2957567430674417,7,False
+2033,14,Rivermouth Grand Prix,Julien Farouk,Red Falcon Racing,8,0,0.2675383761537876,8,False
+2033,14,Rivermouth Grand Prix,Yuri Bernard,Vertex Racing,7,0,0.26117437482301464,9,False
+2033,14,Rivermouth Grand Prix,Junho Novak,Apex Motorsport,2,0,0.20905969385279347,10,False
+2033,14,Rivermouth Grand Prix,Andrej Farouk,Red Falcon Racing,10,0,0.07662871358701483,11,False
+2033,14,Rivermouth Grand Prix,Noah Suzuki,Vertex Racing,9,0,0.053156223390332366,12,False
+2033,14,Rivermouth Grand Prix,Nico Suzuki,Titan Racing,12,0,0.04331578049890163,13,False
+2033,14,Rivermouth Grand Prix,Andrej Diallo,Nova Motorsport,11,0,0.03432655970996839,14,False
+2033,14,Rivermouth Grand Prix,Ricardo Martinez,Nova Motorsport,15,0,0.025208751398395318,15,False
+2033,14,Rivermouth Grand Prix,Rafael Bernard,Quantum F1,16,0,0.001134819651038934,16,False
+2033,14,Rivermouth Grand Prix,Logan Van Dijk,Hyperion Motorsport,19,0,0.00047954826601424074,17,False
+2033,14,Rivermouth Grand Prix,Fernando Rossi,Hyperion Motorsport,18,0,0.00017568357618393207,18,False
+2033,14,Rivermouth Grand Prix,Omar Sato,Phoenix Racing,17,0,7.583339262823107e-05,19,False
+2033,14,Rivermouth Grand Prix,Mason Petrov,Phoenix Racing,20,0,3.2804710742610714e-05,20,False
+2033,15,Frostpeak Grand Prix,Andrej Farouk,Red Falcon Racing,2,0,0.737883876124206,1,True
+2033,15,Frostpeak Grand Prix,Rohan Jung,Apex Motorsport,3,0,0.7154906067345839,2,False
+2033,15,Frostpeak Grand Prix,Yuri Bernard,Vertex Racing,5,0,0.48567525475441836,3,False
+2033,15,Frostpeak Grand Prix,Pieter Diallo,Solar GP,12,0,0.3503610733029396,4,False
+2033,15,Frostpeak Grand Prix,Junho Novak,Apex Motorsport,1,1,0.33073338195589347,5,False
+2033,15,Frostpeak Grand Prix,Anders Karlsson,Titan Racing,9,0,0.3092059507169119,6,False
+2033,15,Frostpeak Grand Prix,Julien Farouk,Red Falcon Racing,8,0,0.29716549562375677,7,False
+2033,15,Frostpeak Grand Prix,Ricardo Martinez,Nova Motorsport,7,0,0.2798534750494348,8,False
+2033,15,Frostpeak Grand Prix,Andrej Diallo,Nova Motorsport,4,0,0.24523803547908227,9,False
+2033,15,Frostpeak Grand Prix,Nico Suzuki,Titan Racing,6,0,0.24478482315207042,10,False
+2033,15,Frostpeak Grand Prix,Miles Park,Velocity GP,11,0,0.24050867008441087,11,False
+2033,15,Frostpeak Grand Prix,Nico Alvarez,Solar GP,13,0,0.15716723345460992,12,False
+2033,15,Frostpeak Grand Prix,Fernando Rossi,Hyperion Motorsport,10,0,0.05926529650899566,13,False
+2033,15,Frostpeak Grand Prix,Noah Suzuki,Vertex Racing,15,0,0.011255709717311442,14,False
+2033,15,Frostpeak Grand Prix,Henrik Suzuki,Velocity GP,20,0,0.007104694168600841,15,False
+2033,15,Frostpeak Grand Prix,Henrik Schmidt,Quantum F1,18,0,0.005899495711115429,16,False
+2033,15,Frostpeak Grand Prix,Omar Sato,Phoenix Racing,14,0,0.005710231164021055,17,False
+2033,15,Frostpeak Grand Prix,Logan Van Dijk,Hyperion Motorsport,16,0,0.003917620639174002,18,False
+2033,15,Frostpeak Grand Prix,Rafael Bernard,Quantum F1,19,0,0.0008059716303984133,19,False
+2033,15,Frostpeak Grand Prix,Mason Petrov,Phoenix Racing,17,0,0.0003000111034108235,20,False
+2033,16,Sunbelt Grand Prix,Henrik Suzuki,Velocity GP,6,0,0.91133790300962,1,True
+2033,16,Sunbelt Grand Prix,Rohan Jung,Apex Motorsport,2,1,0.769954630997298,2,False
+2033,16,Sunbelt Grand Prix,Julien Farouk,Red Falcon Racing,3,0,0.7487304998572901,3,False
+2033,16,Sunbelt Grand Prix,Nico Alvarez,Solar GP,5,0,0.720075054301798,4,False
+2033,16,Sunbelt Grand Prix,Pieter Diallo,Solar GP,8,0,0.5582695507438475,5,False
+2033,16,Sunbelt Grand Prix,Yuri Bernard,Vertex Racing,7,0,0.27528304651521146,6,False
+2033,16,Sunbelt Grand Prix,Anders Karlsson,Titan Racing,11,0,0.2531555322262576,7,False
+2033,16,Sunbelt Grand Prix,Junho Novak,Apex Motorsport,1,0,0.22622831171556113,8,False
+2033,16,Sunbelt Grand Prix,Andrej Diallo,Nova Motorsport,4,0,0.20457663762887152,9,False
+2033,16,Sunbelt Grand Prix,Ricardo Martinez,Nova Motorsport,9,0,0.10991560759002916,10,False
+2033,16,Sunbelt Grand Prix,Miles Park,Velocity GP,15,0,0.043946185893172146,11,False
+2033,16,Sunbelt Grand Prix,Nico Suzuki,Titan Racing,10,0,0.043732400153981575,12,False
+2033,16,Sunbelt Grand Prix,Fernando Rossi,Hyperion Motorsport,12,0,0.041517078610826624,13,False
+2033,16,Sunbelt Grand Prix,Andrej Farouk,Red Falcon Racing,13,0,0.03865438834735548,14,False
+2033,16,Sunbelt Grand Prix,Noah Suzuki,Vertex Racing,14,0,0.014426551823220512,15,False
+2033,16,Sunbelt Grand Prix,Henrik Schmidt,Quantum F1,18,0,0.003790417584257803,16,False
+2033,16,Sunbelt Grand Prix,Logan Van Dijk,Hyperion Motorsport,16,0,0.002565118871685479,17,False
+2033,16,Sunbelt Grand Prix,Rafael Bernard,Quantum F1,19,0,0.0005272857821115876,18,False
+2033,16,Sunbelt Grand Prix,Mason Petrov,Phoenix Racing,17,0,0.0002074917195421167,19,False
+2033,16,Sunbelt Grand Prix,Omar Sato,Phoenix Racing,20,0,3.1937940383158275e-05,20,False
+2033,17,Obsidian Grand Prix,Nico Alvarez,Solar GP,2,0,0.9295223224031077,1,True
+2033,17,Obsidian Grand Prix,Rohan Jung,Apex Motorsport,1,0,0.8345963466003404,2,False
+2033,17,Obsidian Grand Prix,Julien Farouk,Red Falcon Racing,3,0,0.7790538737811317,3,False
+2033,17,Obsidian Grand Prix,Miles Park,Velocity GP,6,1,0.5925763464583681,4,False
+2033,17,Obsidian Grand Prix,Pieter Diallo,Solar GP,9,0,0.5047847941625444,5,False
+2033,17,Obsidian Grand Prix,Nico Suzuki,Titan Racing,4,0,0.4469014146174256,6,False
+2033,17,Obsidian Grand Prix,Logan Van Dijk,Hyperion Motorsport,10,0,0.19485536486019242,7,False
+2033,17,Obsidian Grand Prix,Andrej Farouk,Red Falcon Racing,8,0,0.17035209951293095,8,False
+2033,17,Obsidian Grand Prix,Anders Karlsson,Titan Racing,13,0,0.16832586201648836,9,False
+2033,17,Obsidian Grand Prix,Yuri Bernard,Vertex Racing,11,0,0.16122631348464833,10,False
+2033,17,Obsidian Grand Prix,Rafael Bernard,Quantum F1,12,0,0.15648185439193626,11,False
+2033,17,Obsidian Grand Prix,Andrej Diallo,Nova Motorsport,7,0,0.08717582915426582,12,False
+2033,17,Obsidian Grand Prix,Junho Novak,Apex Motorsport,5,0,0.06166094350286875,13,False
+2033,17,Obsidian Grand Prix,Ricardo Martinez,Nova Motorsport,15,0,0.03184128879617494,14,False
+2033,17,Obsidian Grand Prix,Mason Petrov,Phoenix Racing,14,0,0.011018961931487749,15,False
+2033,17,Obsidian Grand Prix,Henrik Suzuki,Velocity GP,19,0,0.005346970945472484,16,False
+2033,17,Obsidian Grand Prix,Henrik Schmidt,Quantum F1,20,0,0.0010918837758987858,17,False
+2033,17,Obsidian Grand Prix,Fernando Rossi,Hyperion Motorsport,16,0,0.00040742588694794635,18,False
+2033,17,Obsidian Grand Prix,Noah Suzuki,Vertex Racing,18,0,0.0001441897723471469,19,False
+2033,17,Obsidian Grand Prix,Omar Sato,Phoenix Racing,17,0,8.93744931475123e-05,20,False
+2033,18,Palmgrove Grand Prix,Rohan Jung,Apex Motorsport,1,1,0.8254982419238368,1,True
+2033,18,Palmgrove Grand Prix,Julien Farouk,Red Falcon Racing,2,0,0.816991429659434,2,False
+2033,18,Palmgrove Grand Prix,Ricardo Martinez,Nova Motorsport,4,0,0.5859455654462985,3,False
+2033,18,Palmgrove Grand Prix,Yuri Bernard,Vertex Racing,5,0,0.5123475361222587,4,False
+2033,18,Palmgrove Grand Prix,Andrej Farouk,Red Falcon Racing,6,0,0.31908140450299083,5,False
+2033,18,Palmgrove Grand Prix,Nico Alvarez,Solar GP,12,0,0.2516825307611435,6,False
+2033,18,Palmgrove Grand Prix,Anders Karlsson,Titan Racing,10,0,0.23405809758129403,7,False
+2033,18,Palmgrove Grand Prix,Pieter Diallo,Solar GP,14,0,0.19285990250161228,8,False
+2033,18,Palmgrove Grand Prix,Fernando Rossi,Hyperion Motorsport,7,0,0.15158788484879068,9,False
+2033,18,Palmgrove Grand Prix,Junho Novak,Apex Motorsport,3,0,0.13019208437822208,10,False
+2033,18,Palmgrove Grand Prix,Nico Suzuki,Titan Racing,8,0,0.11610082452894098,11,False
+2033,18,Palmgrove Grand Prix,Noah Suzuki,Vertex Racing,11,0,0.05868002310404761,12,False
+2033,18,Palmgrove Grand Prix,Rafael Bernard,Quantum F1,15,0,0.03670383569659456,13,False
+2033,18,Palmgrove Grand Prix,Andrej Diallo,Nova Motorsport,9,0,0.031275334261068724,14,False
+2033,18,Palmgrove Grand Prix,Mason Petrov,Phoenix Racing,13,0,0.015259934062132668,15,False
+2033,18,Palmgrove Grand Prix,Henrik Schmidt,Quantum F1,16,0,0.007345775165088774,16,False
+2033,18,Palmgrove Grand Prix,Henrik Suzuki,Velocity GP,19,0,0.006857103266247306,17,False
+2033,18,Palmgrove Grand Prix,Miles Park,Velocity GP,17,0,0.0013093188284003052,18,False
+2033,18,Palmgrove Grand Prix,Logan Van Dijk,Hyperion Motorsport,18,0,0.000909611283112502,19,False
+2033,18,Palmgrove Grand Prix,Omar Sato,Phoenix Racing,20,0,3.467183331669339e-05,20,False
+2033,19,Starling Grand Prix,Rohan Jung,Apex Motorsport,1,1,0.8244626955119558,1,True
+2033,19,Starling Grand Prix,Anders Karlsson,Titan Racing,5,0,0.7727018775063231,2,False
+2033,19,Starling Grand Prix,Andrej Farouk,Red Falcon Racing,3,0,0.6918664947404997,3,False
+2033,19,Starling Grand Prix,Julien Farouk,Red Falcon Racing,6,0,0.571752552453654,4,False
+2033,19,Starling Grand Prix,Nico Suzuki,Titan Racing,4,0,0.4558222486446795,5,False
+2033,19,Starling Grand Prix,Nico Alvarez,Solar GP,9,0,0.4132381990947287,6,False
+2033,19,Starling Grand Prix,Junho Novak,Apex Motorsport,2,0,0.2190054003543831,7,False
+2033,19,Starling Grand Prix,Rafael Bernard,Quantum F1,11,0,0.19638561702062587,8,False
+2033,19,Starling Grand Prix,Yuri Bernard,Vertex Racing,10,0,0.1391195155516463,9,False
+2033,19,Starling Grand Prix,Noah Suzuki,Vertex Racing,8,0,0.12135368170294071,10,False
+2033,19,Starling Grand Prix,Miles Park,Velocity GP,13,0,0.09810403381974227,11,False
+2033,19,Starling Grand Prix,Andrej Diallo,Nova Motorsport,7,0,0.08863227527927788,12,False
+2033,19,Starling Grand Prix,Logan Van Dijk,Hyperion Motorsport,14,0,0.07764467464502052,13,False
+2033,19,Starling Grand Prix,Henrik Suzuki,Velocity GP,17,0,0.027827224638996364,14,False
+2033,19,Starling Grand Prix,Omar Sato,Phoenix Racing,12,0,0.017235767793760768,15,False
+2033,19,Starling Grand Prix,Pieter Diallo,Solar GP,16,0,0.011799339686612,16,False
+2033,19,Starling Grand Prix,Mason Petrov,Phoenix Racing,15,0,0.006640822625850831,17,False
+2033,19,Starling Grand Prix,Henrik Schmidt,Quantum F1,20,0,0.002544123089695101,18,False
+2033,19,Starling Grand Prix,Ricardo Martinez,Nova Motorsport,19,0,0.000514898946687714,19,False
+2033,19,Starling Grand Prix,Fernando Rossi,Hyperion Motorsport,18,0,0.0004025792667236783,20,False
+2033,20,Verdant Valley Grand Prix,Anders Karlsson,Titan Racing,3,0,0.8864201884297078,1,True
+2033,20,Verdant Valley Grand Prix,Yuri Bernard,Vertex Racing,1,0,0.8764544336474743,2,False
+2033,20,Verdant Valley Grand Prix,Nico Alvarez,Solar GP,6,0,0.7398860688417542,3,False
+2033,20,Verdant Valley Grand Prix,Rohan Jung,Apex Motorsport,2,1,0.7240408240591714,4,False
+2033,20,Verdant Valley Grand Prix,Pieter Diallo,Solar GP,8,0,0.6640171160246129,5,False
+2033,20,Verdant Valley Grand Prix,Andrej Farouk,Red Falcon Racing,4,0,0.595363787288349,6,False
+2033,20,Verdant Valley Grand Prix,Julien Farouk,Red Falcon Racing,7,0,0.49963612093258997,7,False
+2033,20,Verdant Valley Grand Prix,Henrik Schmidt,Quantum F1,12,0,0.4188979869064518,8,False
+2033,20,Verdant Valley Grand Prix,Nico Suzuki,Titan Racing,5,0,0.38051610570405014,9,False
+2033,20,Verdant Valley Grand Prix,Ricardo Martinez,Nova Motorsport,10,0,0.1158172679294344,10,False
+2033,20,Verdant Valley Grand Prix,Rafael Bernard,Quantum F1,13,0,0.10007639028747017,11,False
+2033,20,Verdant Valley Grand Prix,Henrik Suzuki,Velocity GP,16,0,0.05153282663544672,12,False
+2033,20,Verdant Valley Grand Prix,Andrej Diallo,Nova Motorsport,11,0,0.03342877919033408,13,False
+2033,20,Verdant Valley Grand Prix,Noah Suzuki,Vertex Racing,14,0,0.020912108776331394,14,False
+2033,20,Verdant Valley Grand Prix,Junho Novak,Apex Motorsport,9,0,0.01796352141559628,15,False
+2033,20,Verdant Valley Grand Prix,Fernando Rossi,Hyperion Motorsport,15,0,0.01622733321901351,16,False
+2033,20,Verdant Valley Grand Prix,Miles Park,Velocity GP,17,0,0.002900083759259158,17,False
+2033,20,Verdant Valley Grand Prix,Logan Van Dijk,Hyperion Motorsport,20,0,0.0009414986061382948,18,False
+2033,20,Verdant Valley Grand Prix,Omar Sato,Phoenix Racing,18,0,0.0001826134519702044,19,False
+2033,20,Verdant Valley Grand Prix,Mason Petrov,Phoenix Racing,19,0,0.00016490826193021817,20,False
+2033,21,Marble Coast Grand Prix,Pieter Diallo,Solar GP,2,0,0.9697604265047642,1,True
+2033,21,Marble Coast Grand Prix,Henrik Suzuki,Velocity GP,11,0,0.809114005668977,2,False
+2033,21,Marble Coast Grand Prix,Andrej Farouk,Red Falcon Racing,3,0,0.7678753646892026,3,False
+2033,21,Marble Coast Grand Prix,Julien Farouk,Red Falcon Racing,5,0,0.7615458226337543,4,False
+2033,21,Marble Coast Grand Prix,Rohan Jung,Apex Motorsport,4,1,0.5490736851268238,5,False
+2033,21,Marble Coast Grand Prix,Henrik Schmidt,Quantum F1,10,0,0.5193564500737935,6,False
+2033,21,Marble Coast Grand Prix,Junho Novak,Apex Motorsport,1,0,0.3961540484902343,7,False
+2033,21,Marble Coast Grand Prix,Nico Suzuki,Titan Racing,6,0,0.3745145205135268,8,False
+2033,21,Marble Coast Grand Prix,Ricardo Martinez,Nova Motorsport,7,0,0.36765657637990135,9,False
+2033,21,Marble Coast Grand Prix,Yuri Bernard,Vertex Racing,8,0,0.32456051385155044,10,False
+2033,21,Marble Coast Grand Prix,Anders Karlsson,Titan Racing,14,0,0.14530923330344828,11,False
+2033,21,Marble Coast Grand Prix,Miles Park,Velocity GP,13,0,0.1296105078253103,12,False
+2033,21,Marble Coast Grand Prix,Logan Van Dijk,Hyperion Motorsport,15,0,0.06784476673126115,13,False
+2033,21,Marble Coast Grand Prix,Andrej Diallo,Nova Motorsport,9,0,0.05789419504874241,14,False
+2033,21,Marble Coast Grand Prix,Mason Petrov,Phoenix Racing,12,0,0.03100317978377888,15,False
+2033,21,Marble Coast Grand Prix,Nico Alvarez,Solar GP,19,0,0.003965651510744384,16,False
+2033,21,Marble Coast Grand Prix,Rafael Bernard,Quantum F1,18,0,0.002080862421041846,17,False
+2033,21,Marble Coast Grand Prix,Noah Suzuki,Vertex Racing,16,0,0.0015868372840860965,18,False
+2033,21,Marble Coast Grand Prix,Omar Sato,Phoenix Racing,17,0,0.00033191039039600663,19,False
+2033,21,Marble Coast Grand Prix,Fernando Rossi,Hyperion Motorsport,20,0,0.0002712268864974436,20,False
+2033,22,Redstone Grand Prix,Pieter Diallo,Solar GP,5,0,0.8522004633440324,1,True
+2033,22,Redstone Grand Prix,Andrej Farouk,Red Falcon Racing,2,0,0.7758545392303243,2,False
+2033,22,Redstone Grand Prix,Yuri Bernard,Vertex Racing,3,0,0.7367290264069959,3,False
+2033,22,Redstone Grand Prix,Rohan Jung,Apex Motorsport,1,0,0.7077160457628762,4,False
+2033,22,Redstone Grand Prix,Anders Karlsson,Titan Racing,6,0,0.6881735226743135,5,False
+2033,22,Redstone Grand Prix,Nico Alvarez,Solar GP,9,0,0.4267636302257003,6,False
+2033,22,Redstone Grand Prix,Julien Farouk,Red Falcon Racing,11,1,0.24819759664896573,7,False
+2033,22,Redstone Grand Prix,Noah Suzuki,Vertex Racing,7,0,0.16796109654861366,8,False
+2033,22,Redstone Grand Prix,Nico Suzuki,Titan Racing,8,0,0.154176103130409,9,False
+2033,22,Redstone Grand Prix,Junho Novak,Apex Motorsport,4,0,0.12474694914105434,10,False
+2033,22,Redstone Grand Prix,Logan Van Dijk,Hyperion Motorsport,13,0,0.12152211247846609,11,False
+2033,22,Redstone Grand Prix,Ricardo Martinez,Nova Motorsport,12,0,0.0879076422545949,12,False
+2033,22,Redstone Grand Prix,Fernando Rossi,Hyperion Motorsport,10,0,0.06492385959320984,13,False
+2033,22,Redstone Grand Prix,Henrik Schmidt,Quantum F1,17,0,0.011378953186588912,14,False
+2033,22,Redstone Grand Prix,Mason Petrov,Phoenix Racing,14,0,0.010919635970693526,15,False
+2033,22,Redstone Grand Prix,Henrik Suzuki,Velocity GP,20,0,0.01022981279806137,16,False
+2033,22,Redstone Grand Prix,Andrej Diallo,Nova Motorsport,15,0,0.007036571700695074,17,False
+2033,22,Redstone Grand Prix,Rafael Bernard,Quantum F1,16,0,0.004526906842601308,18,False
+2033,22,Redstone Grand Prix,Miles Park,Velocity GP,19,0,0.0012915394065801638,19,False
+2033,22,Redstone Grand Prix,Omar Sato,Phoenix Racing,18,0,0.0002059112357241612,20,False
+2033,23,Twilight Bay Grand Prix,Pieter Diallo,Solar GP,4,0,0.9104091583287628,1,True
+2033,23,Twilight Bay Grand Prix,Andrej Farouk,Red Falcon Racing,2,0,0.7684073477248121,2,False
+2033,23,Twilight Bay Grand Prix,Yuri Bernard,Vertex Racing,3,0,0.7551096878083255,3,False
+2033,23,Twilight Bay Grand Prix,Rohan Jung,Apex Motorsport,1,1,0.7113300679127136,4,False
+2033,23,Twilight Bay Grand Prix,Anders Karlsson,Titan Racing,7,0,0.5954630111747502,5,False
+2033,23,Twilight Bay Grand Prix,Julien Farouk,Red Falcon Racing,6,0,0.5059265709601323,6,False
+2033,23,Twilight Bay Grand Prix,Henrik Schmidt,Quantum F1,12,0,0.4592451192844969,7,False
+2033,23,Twilight Bay Grand Prix,Miles Park,Velocity GP,9,0,0.2994573032740243,8,False
+2033,23,Twilight Bay Grand Prix,Ricardo Martinez,Nova Motorsport,8,0,0.24475310547242413,9,False
+2033,23,Twilight Bay Grand Prix,Nico Suzuki,Titan Racing,11,0,0.10715787387005399,10,False
+2033,23,Twilight Bay Grand Prix,Junho Novak,Apex Motorsport,5,0,0.09277357998905827,11,False
+2033,23,Twilight Bay Grand Prix,Andrej Diallo,Nova Motorsport,10,0,0.031563569564903506,12,False
+2033,23,Twilight Bay Grand Prix,Henrik Suzuki,Velocity GP,16,0,0.02510226081028586,13,False
+2033,23,Twilight Bay Grand Prix,Noah Suzuki,Vertex Racing,14,0,0.024573262014601156,14,False
+2033,23,Twilight Bay Grand Prix,Mason Petrov,Phoenix Racing,13,0,0.02056286478397869,15,False
+2033,23,Twilight Bay Grand Prix,Omar Sato,Phoenix Racing,15,0,0.005911450476280917,16,False
+2033,23,Twilight Bay Grand Prix,Nico Alvarez,Solar GP,18,0,0.0018487713523796774,17,False
+2033,23,Twilight Bay Grand Prix,Logan Van Dijk,Hyperion Motorsport,17,0,0.001416225338711752,18,False
+2033,23,Twilight Bay Grand Prix,Rafael Bernard,Quantum F1,19,0,0.0004907419692882666,19,False
+2033,23,Twilight Bay Grand Prix,Fernando Rossi,Hyperion Motorsport,20,0,0.00010836443595886964,20,False
+2033,24,Aurora Grand Prix,Anders Karlsson,Titan Racing,5,0,0.795411422815779,1,True
+2033,24,Aurora Grand Prix,Yuri Bernard,Vertex Racing,3,0,0.7667225020263218,2,False
+2033,24,Aurora Grand Prix,Pieter Diallo,Solar GP,7,0,0.7464898781814554,3,False
+2033,24,Aurora Grand Prix,Rohan Jung,Apex Motorsport,1,1,0.6892508117035667,4,False
+2033,24,Aurora Grand Prix,Nico Suzuki,Titan Racing,4,0,0.5286291283489907,5,False
+2033,24,Aurora Grand Prix,Nico Alvarez,Solar GP,12,0,0.3026246843855684,6,False
+2033,24,Aurora Grand Prix,Miles Park,Velocity GP,11,0,0.2722015305799941,7,False
+2033,24,Aurora Grand Prix,Junho Novak,Apex Motorsport,2,0,0.2677494920483133,8,False
+2033,24,Aurora Grand Prix,Julien Farouk,Red Falcon Racing,9,0,0.2530685117194363,9,False
+2033,24,Aurora Grand Prix,Andrej Farouk,Red Falcon Racing,8,0,0.2143416396201992,10,False
+2033,24,Aurora Grand Prix,Andrej Diallo,Nova Motorsport,6,0,0.1561445627294273,11,False
+2033,24,Aurora Grand Prix,Ricardo Martinez,Nova Motorsport,13,0,0.07136690156281665,12,False
+2033,24,Aurora Grand Prix,Fernando Rossi,Hyperion Motorsport,10,0,0.06840443631532715,13,False
+2033,24,Aurora Grand Prix,Noah Suzuki,Vertex Racing,14,0,0.022924007837745522,14,False
+2033,24,Aurora Grand Prix,Henrik Suzuki,Velocity GP,20,0,0.008502619189231467,15,False
+2033,24,Aurora Grand Prix,Mason Petrov,Phoenix Racing,15,0,0.00760923929672663,16,False
+2033,24,Aurora Grand Prix,Henrik Schmidt,Quantum F1,19,0,0.0039018774303384565,17,False
+2033,24,Aurora Grand Prix,Rafael Bernard,Quantum F1,16,0,0.0033440901378706473,18,False
+2033,24,Aurora Grand Prix,Logan Van Dijk,Hyperion Motorsport,18,0,0.0018805126003547602,19,False
+2033,24,Aurora Grand Prix,Omar Sato,Phoenix Racing,17,0,0.00024520202625567984,20,False
+2034,1,Grand Prix of Solaria,Henrik Schmidt,Red Falcon Racing,4,0,0.946808976617601,1,True
+2034,1,Grand Prix of Solaria,Hao Wagner,Velocity GP,5,0,0.946079958251717,2,False
+2034,1,Grand Prix of Solaria,Jasper Nowak,Titan Racing,3,0,0.8298654664080488,3,False
+2034,1,Grand Prix of Solaria,Gabriel Rossi,Nova Motorsport,1,1,0.7325860601210721,4,False
+2034,1,Grand Prix of Solaria,Ethan Dubois,Apex Motorsport,2,0,0.6604444860410457,5,False
+2034,1,Grand Prix of Solaria,Harry Novikov,Solar GP,9,0,0.4312472339491742,6,False
+2034,1,Grand Prix of Solaria,Nico Suzuki,Vertex Racing,6,0,0.25601896854932343,7,False
+2034,1,Grand Prix of Solaria,Andrej Santos,Red Falcon Racing,12,0,0.20218642859765978,8,False
+2034,1,Grand Prix of Solaria,Magnus Solberg,Vertex Racing,11,0,0.13398574954765993,9,False
+2034,1,Grand Prix of Solaria,Amir Suzuki,Quantum F1,10,0,0.07975004492881001,10,False
+2034,1,Grand Prix of Solaria,Alejandro Taylor,Titan Racing,7,0,0.06787353263190773,11,False
+2034,1,Grand Prix of Solaria,Junho Novak,Solar GP,8,0,0.04794703929824255,12,False
+2034,1,Grand Prix of Solaria,Callum Fedorov,Phoenix Racing,13,0,0.03063328266629569,13,False
+2034,1,Grand Prix of Solaria,Elias Sato,Hyperion Motorsport,14,0,0.024273000569074086,14,False
+2034,1,Grand Prix of Solaria,Henrik Holm,Phoenix Racing,15,0,0.004324681467912311,15,False
+2034,1,Grand Prix of Solaria,Kenji Berg,Nova Motorsport,16,0,0.0010343942862710914,16,False
+2034,1,Grand Prix of Solaria,Elias Pereira,Hyperion Motorsport,18,0,0.000543788615684535,17,False
+2034,1,Grand Prix of Solaria,Haruto Zhang,Apex Motorsport,19,0,0.0005058384804497227,18,False
+2034,1,Grand Prix of Solaria,Ethan Larsen,Velocity GP,20,0,0.0004912898665375148,19,False
+2034,1,Grand Prix of Solaria,Ethan Baranov,Quantum F1,17,0,0.00012369408964143396,20,False
+2034,2,Northlight Grand Prix,Hao Wagner,Velocity GP,1,0,0.9930848756022246,1,True
+2034,2,Northlight Grand Prix,Henrik Schmidt,Red Falcon Racing,4,1,0.9702139749497796,2,False
+2034,2,Northlight Grand Prix,Ethan Dubois,Apex Motorsport,2,0,0.7604504781156994,3,False
+2034,2,Northlight Grand Prix,Haruto Zhang,Apex Motorsport,6,0,0.5918024561335022,4,False
+2034,2,Northlight Grand Prix,Elias Pereira,Hyperion Motorsport,5,0,0.5803662657289889,5,False
+2034,2,Northlight Grand Prix,Jasper Nowak,Titan Racing,7,0,0.5732300065543018,6,False
+2034,2,Northlight Grand Prix,Junho Novak,Solar GP,3,0,0.42258740651254434,7,False
+2034,2,Northlight Grand Prix,Harry Novikov,Solar GP,12,0,0.3802717264208699,8,False
+2034,2,Northlight Grand Prix,Andrej Santos,Red Falcon Racing,10,0,0.3253333933573761,9,False
+2034,2,Northlight Grand Prix,Gabriel Rossi,Nova Motorsport,8,0,0.15422644346694814,10,False
+2034,2,Northlight Grand Prix,Nico Suzuki,Vertex Racing,9,0,0.1341608845658267,11,False
+2034,2,Northlight Grand Prix,Magnus Solberg,Vertex Racing,13,0,0.09758517004988261,12,False
+2034,2,Northlight Grand Prix,Amir Suzuki,Quantum F1,14,0,0.052103316051676646,13,False
+2034,2,Northlight Grand Prix,Alejandro Taylor,Titan Racing,11,0,0.03973081540092591,14,False
+2034,2,Northlight Grand Prix,Elias Sato,Hyperion Motorsport,15,0,0.025702900177486415,15,False
+2034,2,Northlight Grand Prix,Ethan Larsen,Velocity GP,19,0,0.0014102800932519182,16,False
+2034,2,Northlight Grand Prix,Callum Fedorov,Phoenix Racing,17,0,0.0010232702024774235,17,False
+2034,2,Northlight Grand Prix,Kenji Berg,Nova Motorsport,18,0,0.0008279262653568358,18,False
+2034,2,Northlight Grand Prix,Henrik Holm,Phoenix Racing,16,0,0.00043217783631718847,19,False
+2034,2,Northlight Grand Prix,Ethan Baranov,Quantum F1,20,0,8.022246207648743e-05,20,False
+2034,3,Meridian Grand Prix,Hao Wagner,Velocity GP,6,0,0.940308842713556,1,True
+2034,3,Meridian Grand Prix,Jasper Nowak,Titan Racing,4,1,0.8255600868256859,2,False
+2034,3,Meridian Grand Prix,Ethan Dubois,Apex Motorsport,1,0,0.8108037913364503,3,False
+2034,3,Meridian Grand Prix,Andrej Santos,Red Falcon Racing,5,0,0.7817032703487846,4,False
+2034,3,Meridian Grand Prix,Magnus Solberg,Vertex Racing,3,0,0.7752124103301908,5,False
+2034,3,Meridian Grand Prix,Henrik Schmidt,Red Falcon Racing,9,0,0.7062542195599439,6,False
+2034,3,Meridian Grand Prix,Harry Novikov,Solar GP,8,0,0.6400918781979924,7,False
+2034,3,Meridian Grand Prix,Alejandro Taylor,Titan Racing,2,0,0.44571898833446666,8,False
+2034,3,Meridian Grand Prix,Ethan Larsen,Velocity GP,10,0,0.2336370983451308,9,False
+2034,3,Meridian Grand Prix,Haruto Zhang,Apex Motorsport,11,0,0.19683483460335005,10,False
+2034,3,Meridian Grand Prix,Junho Novak,Solar GP,7,0,0.10061702049559919,11,False
+2034,3,Meridian Grand Prix,Gabriel Rossi,Nova Motorsport,12,0,0.05170540742837626,12,False
+2034,3,Meridian Grand Prix,Nico Suzuki,Vertex Racing,14,0,0.0329889196312055,13,False
+2034,3,Meridian Grand Prix,Kenji Berg,Nova Motorsport,15,0,0.025678244745221353,14,False
+2034,3,Meridian Grand Prix,Henrik Holm,Phoenix Racing,13,0,0.013269897161375811,15,False
+2034,3,Meridian Grand Prix,Elias Pereira,Hyperion Motorsport,16,0,0.0024391441156912776,16,False
+2034,3,Meridian Grand Prix,Amir Suzuki,Quantum F1,18,0,0.0010478020184715071,17,False
+2034,3,Meridian Grand Prix,Callum Fedorov,Phoenix Racing,17,0,0.00097292451374121,18,False
+2034,3,Meridian Grand Prix,Elias Sato,Hyperion Motorsport,19,0,0.0004668020966077972,19,False
+2034,3,Meridian Grand Prix,Ethan Baranov,Quantum F1,20,0,8.671885975675692e-05,20,False
+2034,4,Desert Bloom Grand Prix,Hao Wagner,Velocity GP,2,0,0.9874997721959233,1,True
+2034,4,Desert Bloom Grand Prix,Henrik Schmidt,Red Falcon Racing,4,0,0.943843497841648,2,False
+2034,4,Desert Bloom Grand Prix,Harry Novikov,Solar GP,5,0,0.8574117429371906,3,False
+2034,4,Desert Bloom Grand Prix,Magnus Solberg,Vertex Racing,3,0,0.7373948276117714,4,False
+2034,4,Desert Bloom Grand Prix,Junho Novak,Solar GP,1,1,0.5780289381784347,5,False
+2034,4,Desert Bloom Grand Prix,Jasper Nowak,Titan Racing,6,0,0.5513026107250673,6,False
+2034,4,Desert Bloom Grand Prix,Haruto Zhang,Apex Motorsport,7,0,0.3531951284206953,7,False
+2034,4,Desert Bloom Grand Prix,Andrej Santos,Red Falcon Racing,12,0,0.17599267493044068,8,False
+2034,4,Desert Bloom Grand Prix,Elias Pereira,Hyperion Motorsport,9,0,0.16897036453306918,9,False
+2034,4,Desert Bloom Grand Prix,Gabriel Rossi,Nova Motorsport,8,0,0.10884070077658321,10,False
+2034,4,Desert Bloom Grand Prix,Kenji Berg,Nova Motorsport,11,0,0.10179738314354413,11,False
+2034,4,Desert Bloom Grand Prix,Ethan Dubois,Apex Motorsport,10,0,0.0716262056505915,12,False
+2034,4,Desert Bloom Grand Prix,Amir Suzuki,Quantum F1,14,0,0.03518064407141905,13,False
+2034,4,Desert Bloom Grand Prix,Nico Suzuki,Vertex Racing,15,0,0.01509380891767722,14,False
+2034,4,Desert Bloom Grand Prix,Alejandro Taylor,Titan Racing,13,0,0.010503329175733211,15,False
+2034,4,Desert Bloom Grand Prix,Elias Sato,Hyperion Motorsport,16,0,0.002414828917772251,16,False
+2034,4,Desert Bloom Grand Prix,Ethan Larsen,Velocity GP,19,0,0.0023112483222895524,17,False
+2034,4,Desert Bloom Grand Prix,Callum Fedorov,Phoenix Racing,17,0,0.0014888501834232784,18,False
+2034,4,Desert Bloom Grand Prix,Ethan Baranov,Quantum F1,18,0,0.0003123144796838973,19,False
+2034,4,Desert Bloom Grand Prix,Henrik Holm,Phoenix Racing,20,0,0.00012287628596351877,20,False
+2034,5,Crimson Bay Grand Prix,Hao Wagner,Velocity GP,1,0,0.9942611757662194,1,True
+2034,5,Crimson Bay Grand Prix,Henrik Schmidt,Red Falcon Racing,3,0,0.974472814529214,2,False
+2034,5,Crimson Bay Grand Prix,Jasper Nowak,Titan Racing,2,1,0.9046770291040998,3,False
+2034,5,Crimson Bay Grand Prix,Ethan Dubois,Apex Motorsport,4,0,0.6026800651548028,4,False
+2034,5,Crimson Bay Grand Prix,Harry Novikov,Solar GP,9,0,0.602064922212574,5,False
+2034,5,Crimson Bay Grand Prix,Gabriel Rossi,Nova Motorsport,6,0,0.33356686118632645,6,False
+2034,5,Crimson Bay Grand Prix,Magnus Solberg,Vertex Racing,8,0,0.33005305891505504,7,False
+2034,5,Crimson Bay Grand Prix,Ethan Larsen,Velocity GP,10,0,0.27141051684251705,8,False
+2034,5,Crimson Bay Grand Prix,Alejandro Taylor,Titan Racing,5,0,0.22059382806424296,9,False
+2034,5,Crimson Bay Grand Prix,Callum Fedorov,Phoenix Racing,11,0,0.13788575155787972,10,False
+2034,5,Crimson Bay Grand Prix,Haruto Zhang,Apex Motorsport,14,0,0.09691552535649432,11,False
+2034,5,Crimson Bay Grand Prix,Junho Novak,Solar GP,7,0,0.0951484345610978,12,False
+2034,5,Crimson Bay Grand Prix,Nico Suzuki,Vertex Racing,12,0,0.09277121295979542,13,False
+2034,5,Crimson Bay Grand Prix,Amir Suzuki,Quantum F1,13,0,0.09015618502358812,14,False
+2034,5,Crimson Bay Grand Prix,Kenji Berg,Nova Motorsport,15,0,0.036317785630513376,15,False
+2034,5,Crimson Bay Grand Prix,Andrej Santos,Red Falcon Racing,18,0,0.002005227371247323,16,False
+2034,5,Crimson Bay Grand Prix,Elias Pereira,Hyperion Motorsport,17,0,0.0012152476725411144,17,False
+2034,5,Crimson Bay Grand Prix,Henrik Holm,Phoenix Racing,16,0,0.00030519435279650474,18,False
+2034,5,Crimson Bay Grand Prix,Elias Sato,Hyperion Motorsport,20,0,0.00022923245289328137,19,False
+2034,5,Crimson Bay Grand Prix,Ethan Baranov,Quantum F1,19,0,8.483090137972647e-05,20,False
+2034,6,Silverwind Grand Prix,Hao Wagner,Velocity GP,3,0,0.9865283725253845,1,True
+2034,6,Silverwind Grand Prix,Jasper Nowak,Titan Racing,1,0,0.9154056538097886,2,False
+2034,6,Silverwind Grand Prix,Henrik Schmidt,Red Falcon Racing,8,0,0.8110546806189772,3,False
+2034,6,Silverwind Grand Prix,Gabriel Rossi,Nova Motorsport,2,0,0.7116504212886191,4,False
+2034,6,Silverwind Grand Prix,Magnus Solberg,Vertex Racing,4,1,0.7012013987632032,5,False
+2034,6,Silverwind Grand Prix,Harry Novikov,Solar GP,11,0,0.5970483957000171,6,False
+2034,6,Silverwind Grand Prix,Haruto Zhang,Apex Motorsport,7,0,0.48495426023707994,7,False
+2034,6,Silverwind Grand Prix,Ethan Dubois,Apex Motorsport,5,0,0.4775849452232461,8,False
+2034,6,Silverwind Grand Prix,Kenji Berg,Nova Motorsport,6,0,0.4342970803679598,9,False
+2034,6,Silverwind Grand Prix,Andrej Santos,Red Falcon Racing,10,0,0.34481709278948325,10,False
+2034,6,Silverwind Grand Prix,Elias Pereira,Hyperion Motorsport,12,0,0.12630188697584835,11,False
+2034,6,Silverwind Grand Prix,Ethan Larsen,Velocity GP,15,0,0.07828031745104277,12,False
+2034,6,Silverwind Grand Prix,Junho Novak,Solar GP,9,0,0.03932487577839689,13,False
+2034,6,Silverwind Grand Prix,Ethan Baranov,Quantum F1,13,0,0.015343135690061198,14,False
+2034,6,Silverwind Grand Prix,Alejandro Taylor,Titan Racing,14,0,0.011174476917915042,15,False
+2034,6,Silverwind Grand Prix,Nico Suzuki,Vertex Racing,16,0,0.0014576108041750994,16,False
+2034,6,Silverwind Grand Prix,Amir Suzuki,Quantum F1,17,0,0.0012918357340431983,17,False
+2034,6,Silverwind Grand Prix,Elias Sato,Hyperion Motorsport,18,0,0.0006040301152492352,18,False
+2034,6,Silverwind Grand Prix,Callum Fedorov,Phoenix Racing,19,0,0.0003651660416048795,19,False
+2034,6,Silverwind Grand Prix,Henrik Holm,Phoenix Racing,20,0,7.542788797587047e-05,20,False
+2034,7,Copper Hills Grand Prix,Henrik Schmidt,Red Falcon Racing,2,1,0.9670152409881649,1,True
+2034,7,Copper Hills Grand Prix,Hao Wagner,Velocity GP,8,0,0.8145638547300283,2,False
+2034,7,Copper Hills Grand Prix,Ethan Dubois,Apex Motorsport,1,0,0.7253183297657204,3,False
+2034,7,Copper Hills Grand Prix,Harry Novikov,Solar GP,9,0,0.5042757712680361,4,False
+2034,7,Copper Hills Grand Prix,Jasper Nowak,Titan Racing,6,0,0.4012835565317368,5,False
+2034,7,Copper Hills Grand Prix,Gabriel Rossi,Nova Motorsport,5,0,0.2976798426530563,6,False
+2034,7,Copper Hills Grand Prix,Alejandro Taylor,Titan Racing,3,0,0.24325230476006796,7,False
+2034,7,Copper Hills Grand Prix,Elias Sato,Hyperion Motorsport,7,0,0.16462915124177185,8,False
+2034,7,Copper Hills Grand Prix,Junho Novak,Solar GP,4,0,0.1574483487568137,9,False
+2034,7,Copper Hills Grand Prix,Andrej Santos,Red Falcon Racing,14,0,0.0960247405630988,10,False
+2034,7,Copper Hills Grand Prix,Kenji Berg,Nova Motorsport,11,0,0.08544781793564646,11,False
+2034,7,Copper Hills Grand Prix,Haruto Zhang,Apex Motorsport,13,0,0.07167277944991052,12,False
+2034,7,Copper Hills Grand Prix,Magnus Solberg,Vertex Racing,12,0,0.06097835952066013,13,False
+2034,7,Copper Hills Grand Prix,Nico Suzuki,Vertex Racing,10,0,0.05178083543161971,14,False
+2034,7,Copper Hills Grand Prix,Amir Suzuki,Quantum F1,15,0,0.019842937438704123,15,False
+2034,7,Copper Hills Grand Prix,Elias Pereira,Hyperion Motorsport,17,0,0.0005378324310892031,16,False
+2034,7,Copper Hills Grand Prix,Ethan Larsen,Velocity GP,20,0,0.00033331087216151935,17,False
+2034,7,Copper Hills Grand Prix,Callum Fedorov,Phoenix Racing,18,0,0.000210531006822937,18,False
+2034,7,Copper Hills Grand Prix,Henrik Holm,Phoenix Racing,16,0,0.0001332018072092071,19,False
+2034,7,Copper Hills Grand Prix,Ethan Baranov,Quantum F1,19,0,3.8214810054168786e-05,20,False
+2034,8,Monsoon Coast Grand Prix,Henrik Schmidt,Red Falcon Racing,3,0,0.9704824843856453,1,True
+2034,8,Monsoon Coast Grand Prix,Andrej Santos,Red Falcon Racing,2,0,0.9278336251348765,2,False
+2034,8,Monsoon Coast Grand Prix,Jasper Nowak,Titan Racing,1,0,0.9102936677912076,3,False
+2034,8,Monsoon Coast Grand Prix,Harry Novikov,Solar GP,6,0,0.8677783603492052,4,False
+2034,8,Monsoon Coast Grand Prix,Hao Wagner,Velocity GP,12,0,0.7571888076249859,5,False
+2034,8,Monsoon Coast Grand Prix,Gabriel Rossi,Nova Motorsport,4,0,0.5353278007887708,6,False
+2034,8,Monsoon Coast Grand Prix,Ethan Dubois,Apex Motorsport,5,1,0.48667581973426777,7,False
+2034,8,Monsoon Coast Grand Prix,Haruto Zhang,Apex Motorsport,8,0,0.39445482288201855,8,False
+2034,8,Monsoon Coast Grand Prix,Ethan Larsen,Velocity GP,9,0,0.3532632117658677,9,False
+2034,8,Monsoon Coast Grand Prix,Amir Suzuki,Quantum F1,7,0,0.32709381231536416,10,False
+2034,8,Monsoon Coast Grand Prix,Magnus Solberg,Vertex Racing,13,0,0.07831823614399203,11,False
+2034,8,Monsoon Coast Grand Prix,Junho Novak,Solar GP,11,0,0.036685272526943466,12,False
+2034,8,Monsoon Coast Grand Prix,Alejandro Taylor,Titan Racing,10,0,0.031365990066199036,13,False
+2034,8,Monsoon Coast Grand Prix,Elias Sato,Hyperion Motorsport,15,0,0.025144211827399343,14,False
+2034,8,Monsoon Coast Grand Prix,Henrik Holm,Phoenix Racing,14,0,0.009909032361646478,15,False
+2034,8,Monsoon Coast Grand Prix,Nico Suzuki,Vertex Racing,16,0,0.0009990613735341826,16,False
+2034,8,Monsoon Coast Grand Prix,Elias Pereira,Hyperion Motorsport,18,0,0.0007771924054045227,17,False
+2034,8,Monsoon Coast Grand Prix,Callum Fedorov,Phoenix Racing,17,0,0.0006923444448599496,18,False
+2034,8,Monsoon Coast Grand Prix,Kenji Berg,Nova Motorsport,19,0,0.00037989372435058604,19,False
+2034,8,Monsoon Coast Grand Prix,Ethan Baranov,Quantum F1,20,0,5.786338100794617e-05,20,False
+2034,9,Iron Harbor Grand Prix,Hao Wagner,Velocity GP,4,0,0.9806321248701122,1,True
+2034,9,Iron Harbor Grand Prix,Henrik Schmidt,Red Falcon Racing,3,1,0.9739393873224824,2,False
+2034,9,Iron Harbor Grand Prix,Andrej Santos,Red Falcon Racing,5,0,0.8362160242480767,3,False
+2034,9,Iron Harbor Grand Prix,Ethan Dubois,Apex Motorsport,1,0,0.7945243394946667,4,False
+2034,9,Iron Harbor Grand Prix,Gabriel Rossi,Nova Motorsport,2,0,0.7769430191743105,5,False
+2034,9,Iron Harbor Grand Prix,Harry Novikov,Solar GP,12,0,0.5022027695511007,6,False
+2034,9,Iron Harbor Grand Prix,Elias Sato,Hyperion Motorsport,7,0,0.3308114940840629,7,False
+2034,9,Iron Harbor Grand Prix,Magnus Solberg,Vertex Racing,8,0,0.3032602988725585,8,False
+2034,9,Iron Harbor Grand Prix,Ethan Larsen,Velocity GP,10,0,0.30164293878669235,9,False
+2034,9,Iron Harbor Grand Prix,Haruto Zhang,Apex Motorsport,11,0,0.2381785588432142,10,False
+2034,9,Iron Harbor Grand Prix,Junho Novak,Solar GP,6,0,0.15781442555854336,11,False
+2034,9,Iron Harbor Grand Prix,Jasper Nowak,Titan Racing,14,0,0.09230728302284051,12,False
+2034,9,Iron Harbor Grand Prix,Kenji Berg,Nova Motorsport,13,0,0.06926484680483054,13,False
+2034,9,Iron Harbor Grand Prix,Alejandro Taylor,Titan Racing,9,0,0.05906560940173462,14,False
+2034,9,Iron Harbor Grand Prix,Ethan Baranov,Quantum F1,15,0,0.005743744088818223,15,False
+2034,9,Iron Harbor Grand Prix,Nico Suzuki,Vertex Racing,16,0,0.002653498403542802,16,False
+2034,9,Iron Harbor Grand Prix,Elias Pereira,Hyperion Motorsport,18,0,0.0019419610614500678,17,False
+2034,9,Iron Harbor Grand Prix,Amir Suzuki,Quantum F1,19,0,0.0012033457410852075,18,False
+2034,9,Iron Harbor Grand Prix,Henrik Holm,Phoenix Racing,17,0,0.0004899349473656222,19,False
+2034,9,Iron Harbor Grand Prix,Callum Fedorov,Phoenix Racing,20,0,0.00048091169372022297,20,False
+2034,10,Golden Delta Grand Prix,Henrik Schmidt,Red Falcon Racing,4,0,0.9188751781874613,1,True
+2034,10,Golden Delta Grand Prix,Gabriel Rossi,Nova Motorsport,1,1,0.742867336629966,2,False
+2034,10,Golden Delta Grand Prix,Jasper Nowak,Titan Racing,5,0,0.6329537868621369,3,False
+2034,10,Golden Delta Grand Prix,Hao Wagner,Velocity GP,13,0,0.5531779020719082,4,False
+2034,10,Golden Delta Grand Prix,Ethan Dubois,Apex Motorsport,3,0,0.5245275740335703,5,False
+2034,10,Golden Delta Grand Prix,Harry Novikov,Solar GP,11,0,0.45911637096387503,6,False
+2034,10,Golden Delta Grand Prix,Haruto Zhang,Apex Motorsport,7,0,0.41352619001901064,7,False
+2034,10,Golden Delta Grand Prix,Alejandro Taylor,Titan Racing,2,0,0.3829267960119286,8,False
+2034,10,Golden Delta Grand Prix,Andrej Santos,Red Falcon Racing,12,0,0.19583993001581837,9,False
+2034,10,Golden Delta Grand Prix,Nico Suzuki,Vertex Racing,8,0,0.14358219616057308,10,False
+2034,10,Golden Delta Grand Prix,Kenji Berg,Nova Motorsport,9,0,0.1321358634976775,11,False
+2034,10,Golden Delta Grand Prix,Magnus Solberg,Vertex Racing,10,0,0.09559670699475166,12,False
+2034,10,Golden Delta Grand Prix,Henrik Holm,Phoenix Racing,6,0,0.0925191200103697,13,False
+2034,10,Golden Delta Grand Prix,Elias Pereira,Hyperion Motorsport,14,0,0.03608835483913413,14,False
+2034,10,Golden Delta Grand Prix,Callum Fedorov,Phoenix Racing,15,0,0.014287231858398801,15,False
+2034,10,Golden Delta Grand Prix,Ethan Larsen,Velocity GP,18,0,0.0021979506493655207,16,False
+2034,10,Golden Delta Grand Prix,Amir Suzuki,Quantum F1,17,0,0.0013206935645274493,17,False
+2034,10,Golden Delta Grand Prix,Junho Novak,Solar GP,16,0,0.0005132581964197814,18,False
+2034,10,Golden Delta Grand Prix,Elias Sato,Hyperion Motorsport,19,0,0.0005045535384351522,19,False
+2034,10,Golden Delta Grand Prix,Ethan Baranov,Quantum F1,20,0,8.001887240508888e-05,20,False
+2034,11,Azure Coast Grand Prix,Harry Novikov,Solar GP,2,0,0.9617300059828138,1,True
+2034,11,Azure Coast Grand Prix,Jasper Nowak,Titan Racing,1,1,0.9164730459405808,2,False
+2034,11,Azure Coast Grand Prix,Henrik Schmidt,Red Falcon Racing,8,0,0.67679612842427,3,False
+2034,11,Azure Coast Grand Prix,Hao Wagner,Velocity GP,13,0,0.6750286772006849,4,False
+2034,11,Azure Coast Grand Prix,Andrej Santos,Red Falcon Racing,11,0,0.36707026854701763,5,False
+2034,11,Azure Coast Grand Prix,Nico Suzuki,Vertex Racing,5,0,0.3531156055809216,6,False
+2034,11,Azure Coast Grand Prix,Alejandro Taylor,Titan Racing,3,0,0.3110958682004817,7,False
+2034,11,Azure Coast Grand Prix,Magnus Solberg,Vertex Racing,7,0,0.2732204612073644,8,False
+2034,11,Azure Coast Grand Prix,Ethan Dubois,Apex Motorsport,6,0,0.25598973860161245,9,False
+2034,11,Azure Coast Grand Prix,Junho Novak,Solar GP,4,0,0.23976767764925203,10,False
+2034,11,Azure Coast Grand Prix,Elias Pereira,Hyperion Motorsport,12,0,0.10984014275123993,11,False
+2034,11,Azure Coast Grand Prix,Ethan Larsen,Velocity GP,14,0,0.10693927780348597,12,False
+2034,11,Azure Coast Grand Prix,Kenji Berg,Nova Motorsport,10,0,0.09810686927090838,13,False
+2034,11,Azure Coast Grand Prix,Gabriel Rossi,Nova Motorsport,9,0,0.06669240926046924,14,False
+2034,11,Azure Coast Grand Prix,Elias Sato,Hyperion Motorsport,15,0,0.024234600200186356,15,False
+2034,11,Azure Coast Grand Prix,Amir Suzuki,Quantum F1,16,0,0.0006120209389218739,16,False
+2034,11,Azure Coast Grand Prix,Haruto Zhang,Apex Motorsport,19,0,0.00030301628099449614,17,False
+2034,11,Azure Coast Grand Prix,Callum Fedorov,Phoenix Racing,20,0,7.240541082104656e-05,18,False
+2034,11,Azure Coast Grand Prix,Ethan Baranov,Quantum F1,17,0,7.206986549131257e-05,19,False
+2034,11,Azure Coast Grand Prix,Henrik Holm,Phoenix Racing,18,0,5.588311558838493e-05,20,False
+2034,12,Sable Dunes Grand Prix,Harry Novikov,Solar GP,4,0,0.9365846348469844,1,True
+2034,12,Sable Dunes Grand Prix,Jasper Nowak,Titan Racing,1,0,0.9257982482599291,2,False
+2034,12,Sable Dunes Grand Prix,Hao Wagner,Velocity GP,8,0,0.9151100495624901,3,False
+2034,12,Sable Dunes Grand Prix,Andrej Santos,Red Falcon Racing,3,0,0.9125467632444179,4,False
+2034,12,Sable Dunes Grand Prix,Henrik Schmidt,Red Falcon Racing,6,0,0.8746703747923648,5,False
+2034,12,Sable Dunes Grand Prix,Alejandro Taylor,Titan Racing,2,1,0.5021596308150392,6,False
+2034,12,Sable Dunes Grand Prix,Magnus Solberg,Vertex Racing,7,0,0.42497240101357364,7,False
+2034,12,Sable Dunes Grand Prix,Gabriel Rossi,Nova Motorsport,5,0,0.3885091815800457,8,False
+2034,12,Sable Dunes Grand Prix,Haruto Zhang,Apex Motorsport,9,0,0.3112812614471746,9,False
+2034,12,Sable Dunes Grand Prix,Ethan Dubois,Apex Motorsport,10,0,0.08784072404584647,10,False
+2034,12,Sable Dunes Grand Prix,Nico Suzuki,Vertex Racing,13,0,0.05377491690682437,11,False
+2034,12,Sable Dunes Grand Prix,Kenji Berg,Nova Motorsport,14,0,0.05038861480540891,12,False
+2034,12,Sable Dunes Grand Prix,Junho Novak,Solar GP,11,0,0.04478469576736167,13,False
+2034,12,Sable Dunes Grand Prix,Henrik Holm,Phoenix Racing,12,0,0.025316834324811313,14,False
+2034,12,Sable Dunes Grand Prix,Ethan Baranov,Quantum F1,15,0,0.0060839780336711105,15,False
+2034,12,Sable Dunes Grand Prix,Elias Pereira,Hyperion Motorsport,16,0,0.003443948752827631,16,False
+2034,12,Sable Dunes Grand Prix,Ethan Larsen,Velocity GP,18,0,0.0031848088009383073,17,False
+2034,12,Sable Dunes Grand Prix,Elias Sato,Hyperion Motorsport,17,0,0.0016510820693000706,18,False
+2034,12,Sable Dunes Grand Prix,Amir Suzuki,Quantum F1,20,0,0.0005465202456856969,19,False
+2034,12,Sable Dunes Grand Prix,Callum Fedorov,Phoenix Racing,19,0,0.0005315371297848233,20,False
+2034,13,Highland Grand Prix,Harry Novikov,Solar GP,3,0,0.9516778053480593,1,True
+2034,13,Highland Grand Prix,Andrej Santos,Red Falcon Racing,2,0,0.9239725491653771,2,False
+2034,13,Highland Grand Prix,Hao Wagner,Velocity GP,8,0,0.9054273075069111,3,False
+2034,13,Highland Grand Prix,Ethan Dubois,Apex Motorsport,1,1,0.7678776726138585,4,False
+2034,13,Highland Grand Prix,Jasper Nowak,Titan Racing,4,0,0.7387858105498417,5,False
+2034,13,Highland Grand Prix,Henrik Schmidt,Red Falcon Racing,9,0,0.6542204903247489,6,False
+2034,13,Highland Grand Prix,Haruto Zhang,Apex Motorsport,7,0,0.4913902317081651,7,False
+2034,13,Highland Grand Prix,Elias Sato,Hyperion Motorsport,6,0,0.3658180762112193,8,False
+2034,13,Highland Grand Prix,Gabriel Rossi,Nova Motorsport,5,0,0.32767498501757286,9,False
+2034,13,Highland Grand Prix,Kenji Berg,Nova Motorsport,10,0,0.11564732617746949,10,False
+2034,13,Highland Grand Prix,Magnus Solberg,Vertex Racing,12,0,0.11166296743563223,11,False
+2034,13,Highland Grand Prix,Elias Pereira,Hyperion Motorsport,13,0,0.08437407749219646,12,False
+2034,13,Highland Grand Prix,Junho Novak,Solar GP,11,0,0.03906108454345216,13,False
+2034,13,Highland Grand Prix,Nico Suzuki,Vertex Racing,15,0,0.022431671806780153,14,False
+2034,13,Highland Grand Prix,Alejandro Taylor,Titan Racing,14,0,0.007508475396652824,15,False
+2034,13,Highland Grand Prix,Ethan Larsen,Velocity GP,17,0,0.0024646874768653815,16,False
+2034,13,Highland Grand Prix,Amir Suzuki,Quantum F1,18,0,0.0006635499116303617,17,False
+2034,13,Highland Grand Prix,Ethan Baranov,Quantum F1,16,0,0.00029726882264539083,18,False
+2034,13,Highland Grand Prix,Callum Fedorov,Phoenix Racing,20,0,0.00018372481697824432,19,False
+2034,13,Highland Grand Prix,Henrik Holm,Phoenix Racing,19,0,8.967421181025303e-05,20,False
+2034,14,Rivermouth Grand Prix,Jasper Nowak,Titan Racing,1,1,0.8949737863344631,1,True
+2034,14,Rivermouth Grand Prix,Hao Wagner,Velocity GP,12,0,0.7657452329317309,2,False
+2034,14,Rivermouth Grand Prix,Harry Novikov,Solar GP,8,0,0.6703523085037539,3,False
+2034,14,Rivermouth Grand Prix,Andrej Santos,Red Falcon Racing,6,0,0.6618115885181322,4,False
+2034,14,Rivermouth Grand Prix,Henrik Schmidt,Red Falcon Racing,9,0,0.6521952696087744,5,False
+2034,14,Rivermouth Grand Prix,Gabriel Rossi,Nova Motorsport,2,0,0.6107181403302272,6,False
+2034,14,Rivermouth Grand Prix,Ethan Dubois,Apex Motorsport,3,0,0.5024060006174337,7,False
+2034,14,Rivermouth Grand Prix,Elias Sato,Hyperion Motorsport,5,0,0.426584321235222,8,False
+2034,14,Rivermouth Grand Prix,Magnus Solberg,Vertex Racing,7,0,0.3485668725628428,9,False
+2034,14,Rivermouth Grand Prix,Haruto Zhang,Apex Motorsport,11,0,0.24789952972420942,10,False
+2034,14,Rivermouth Grand Prix,Alejandro Taylor,Titan Racing,4,0,0.17881095460859964,11,False
+2034,14,Rivermouth Grand Prix,Elias Pereira,Hyperion Motorsport,13,0,0.07493136867116519,12,False
+2034,14,Rivermouth Grand Prix,Nico Suzuki,Vertex Racing,10,0,0.06953132391483216,13,False
+2034,14,Rivermouth Grand Prix,Amir Suzuki,Quantum F1,15,0,0.027567998334779496,14,False
+2034,14,Rivermouth Grand Prix,Junho Novak,Solar GP,14,0,0.010653007105602663,15,False
+2034,14,Rivermouth Grand Prix,Kenji Berg,Nova Motorsport,17,0,0.0005576249573887157,16,False
+2034,14,Rivermouth Grand Prix,Ethan Larsen,Velocity GP,20,0,0.00042883593843911913,17,False
+2034,14,Rivermouth Grand Prix,Callum Fedorov,Phoenix Racing,18,0,0.00025137875107715996,18,False
+2034,14,Rivermouth Grand Prix,Henrik Holm,Phoenix Racing,16,0,0.00018102012922980676,19,False
+2034,14,Rivermouth Grand Prix,Ethan Baranov,Quantum F1,19,0,5.008072416763211e-05,20,False
+2034,15,Frostpeak Grand Prix,Henrik Schmidt,Red Falcon Racing,3,0,0.9689684034466989,1,True
+2034,15,Frostpeak Grand Prix,Hao Wagner,Velocity GP,6,0,0.9576318159225095,2,False
+2034,15,Frostpeak Grand Prix,Jasper Nowak,Titan Racing,2,1,0.8331146758971426,3,False
+2034,15,Frostpeak Grand Prix,Andrej Santos,Red Falcon Racing,8,0,0.5065041199448331,4,False
+2034,15,Frostpeak Grand Prix,Alejandro Taylor,Titan Racing,1,0,0.4409447199703035,5,False
+2034,15,Frostpeak Grand Prix,Ethan Dubois,Apex Motorsport,5,0,0.317254894794777,6,False
+2034,15,Frostpeak Grand Prix,Junho Novak,Solar GP,4,0,0.25910716408829354,7,False
+2034,15,Frostpeak Grand Prix,Harry Novikov,Solar GP,15,0,0.19390580515577652,8,False
+2034,15,Frostpeak Grand Prix,Gabriel Rossi,Nova Motorsport,7,0,0.180718447306796,9,False
+2034,15,Frostpeak Grand Prix,Elias Pereira,Hyperion Motorsport,11,0,0.16121873340772686,10,False
+2034,15,Frostpeak Grand Prix,Amir Suzuki,Quantum F1,12,0,0.09805529711140731,11,False
+2034,15,Frostpeak Grand Prix,Ethan Larsen,Velocity GP,14,0,0.0935466252915782,12,False
+2034,15,Frostpeak Grand Prix,Nico Suzuki,Vertex Racing,10,0,0.08099569768116625,13,False
+2034,15,Frostpeak Grand Prix,Kenji Berg,Nova Motorsport,13,0,0.0634759500542337,14,False
+2034,15,Frostpeak Grand Prix,Henrik Holm,Phoenix Racing,9,0,0.035864150854258085,15,False
+2034,15,Frostpeak Grand Prix,Magnus Solberg,Vertex Racing,16,0,0.0027690147072057655,16,False
+2034,15,Frostpeak Grand Prix,Haruto Zhang,Apex Motorsport,18,0,0.0017616878113346946,17,False
+2034,15,Frostpeak Grand Prix,Elias Sato,Hyperion Motorsport,17,0,0.0011102938554080183,18,False
+2034,15,Frostpeak Grand Prix,Callum Fedorov,Phoenix Racing,20,0,0.00024199750936139156,19,False
+2034,15,Frostpeak Grand Prix,Ethan Baranov,Quantum F1,19,0,0.00012030093284365091,20,False
+2034,16,Sunbelt Grand Prix,Henrik Schmidt,Red Falcon Racing,2,0,0.9731474480944711,1,True
+2034,16,Sunbelt Grand Prix,Harry Novikov,Solar GP,3,0,0.9473526479563446,2,False
+2034,16,Sunbelt Grand Prix,Andrej Santos,Red Falcon Racing,1,0,0.9454405089316847,3,False
+2034,16,Sunbelt Grand Prix,Hao Wagner,Velocity GP,13,0,0.6497794130622565,4,False
+2034,16,Sunbelt Grand Prix,Haruto Zhang,Apex Motorsport,6,0,0.5427807489975848,5,False
+2034,16,Sunbelt Grand Prix,Jasper Nowak,Titan Racing,5,0,0.46124516648503366,6,False
+2034,16,Sunbelt Grand Prix,Ethan Dubois,Apex Motorsport,4,1,0.3730518217229106,7,False
+2034,16,Sunbelt Grand Prix,Kenji Berg,Nova Motorsport,7,0,0.2647426778073185,8,False
+2034,16,Sunbelt Grand Prix,Elias Pereira,Hyperion Motorsport,9,0,0.16606864958530748,9,False
+2034,16,Sunbelt Grand Prix,Gabriel Rossi,Nova Motorsport,8,0,0.11782624784769014,10,False
+2034,16,Sunbelt Grand Prix,Nico Suzuki,Vertex Racing,12,0,0.0532188510938068,11,False
+2034,16,Sunbelt Grand Prix,Magnus Solberg,Vertex Racing,14,0,0.04165431562972935,12,False
+2034,16,Sunbelt Grand Prix,Henrik Holm,Phoenix Racing,10,0,0.02033989964550881,13,False
+2034,16,Sunbelt Grand Prix,Alejandro Taylor,Titan Racing,11,0,0.018351813168248566,14,False
+2034,16,Sunbelt Grand Prix,Junho Novak,Solar GP,15,0,0.005318400340152207,15,False
+2034,16,Sunbelt Grand Prix,Ethan Larsen,Velocity GP,18,0,0.0017304337208918386,16,False
+2034,16,Sunbelt Grand Prix,Amir Suzuki,Quantum F1,17,0,0.0010165548408963834,17,False
+2034,16,Sunbelt Grand Prix,Elias Sato,Hyperion Motorsport,19,0,0.00031667699164346635,18,False
+2034,16,Sunbelt Grand Prix,Ethan Baranov,Quantum F1,16,0,0.0002987075357931334,19,False
+2034,16,Sunbelt Grand Prix,Callum Fedorov,Phoenix Racing,20,0,0.00017195509882690876,20,False

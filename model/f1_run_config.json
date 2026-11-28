@@ -1,0 +1,32 @@
+{
+  "selected_model": "Logistic Regression",
+  "selected_model_type": "Baseline",
+  "classification_threshold": 0.8569820768519137,
+  "random_state": 42,
+  "train_seasons": [
+    2018,
+    2029
+  ],
+  "validation_seasons": [
+    2030,
+    2031
+  ],
+  "test_seasons": [
+    2032,
+    2034
+  ],
+  "test_metrics": {
+    "Accuracy": 0.91015625,
+    "Balanced Accuracy": 0.567845394736842,
+    "Precision": 0.16,
+    "Recall": 0.1875,
+    "F1-Score": 0.17266187050359713,
+    "ROC-AUC": 0.8354106702302632,
+    "PR-AUC": 0.16136477334547986,
+    "Top-1 Accuracy": 0.1875,
+    "Top-3 Accuracy": 0.53125,
+    "Top-5 Accuracy": 0.75,
+    "MRR": 0.42816649496336995,
+    "Mean Winner Rank": 3.9375
+  }
+}

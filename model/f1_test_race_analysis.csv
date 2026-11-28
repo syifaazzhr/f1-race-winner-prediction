@@ -1,0 +1,65 @@
+season,round,race_name,predicted_winner_driver,constructor,predicted_winner_grid,winner,win_probability,predicted_rank,predicted_winner,correct_prediction,actual_winner,actual_winner_grid,actual_winner_rank,winner_started_on_pole,pole_rule_correct
+2032,1,Grand Prix of Solaria,Anders Marino,Solar GP,1,0,0.9393009790570594,1,True,False,Ethan Baranov,3,5,False,0.0
+2032,2,Northlight Grand Prix,Anders Marino,Solar GP,6,0,0.7709824818300022,1,True,False,Rafael Choi,1,2,True,1.0
+2032,3,Meridian Grand Prix,Matteo Moreau,Velocity GP,2,0,0.8545076017010467,1,True,False,Ethan Baranov,4,8,False,0.0
+2032,4,Desert Bloom Grand Prix,Hao Holm,Apex Motorsport,1,0,0.7788644465282258,1,True,False,Lucas Pereira,9,7,False,0.0
+2032,5,Crimson Bay Grand Prix,Anders Marino,Solar GP,4,0,0.8906478649531089,1,True,False,Hao Holm,6,7,False,0.0
+2032,6,Silverwind Grand Prix,Seojun Andersen,Apex Motorsport,3,0,0.6521489460634992,1,True,False,Lucas Pereira,5,2,False,0.0
+2032,7,Copper Hills Grand Prix,Anders Marino,Solar GP,1,0,0.9387618523164709,1,True,False,Bruno Sharma,10,9,False,0.0
+2032,8,Monsoon Coast Grand Prix,Anders Marino,Solar GP,2,1,0.9448630309980356,1,True,True,Anders Marino,2,1,False,0.0
+2032,9,Iron Harbor Grand Prix,Anders Marino,Solar GP,5,0,0.8174265338636909,1,True,False,Hao Holm,1,2,True,1.0
+2032,10,Golden Delta Grand Prix,Anders Marino,Solar GP,2,0,0.908102824165445,1,True,False,Matteo Moreau,7,3,False,0.0
+2032,11,Azure Coast Grand Prix,Theo Rahman,Nova Motorsport,1,1,0.8299740312845766,1,True,True,Theo Rahman,1,1,True,1.0
+2032,12,Sable Dunes Grand Prix,Anders Marino,Solar GP,3,0,0.9132454432472502,1,True,False,Connor Novikov,4,6,False,0.0
+2032,13,Highland Grand Prix,Rafael Choi,Titan Racing,1,0,0.6606422135341128,1,True,False,Ethan Baranov,2,6,False,0.0
+2032,14,Rivermouth Grand Prix,Vikram Tanaka,Hyperion Motorsport,1,0,0.850820038792142,1,True,False,Tariq Karlsson,6,9,False,0.0
+2032,15,Frostpeak Grand Prix,Jack Martinez,Phoenix Racing,4,0,0.6614487368979213,1,True,False,Rafael Choi,11,13,False,0.0
+2032,16,Sunbelt Grand Prix,Bruno Sharma,Vertex Racing,3,1,0.6978248608510847,1,True,True,Bruno Sharma,3,1,False,0.0
+2032,17,Obsidian Grand Prix,Anders Marino,Solar GP,4,1,0.867175275785843,1,True,True,Anders Marino,4,1,False,0.0
+2032,18,Palmgrove Grand Prix,Anders Marino,Solar GP,1,0,0.9515676141124905,1,True,False,Seojun Andersen,4,2,False,0.0
+2032,19,Starling Grand Prix,Hao Holm,Apex Motorsport,1,0,0.7413053042653973,1,True,False,Seojun Andersen,2,2,False,0.0
+2032,20,Verdant Valley Grand Prix,Anders Marino,Solar GP,4,0,0.8714226881187288,1,True,False,Bruno Sharma,2,2,False,0.0
+2032,21,Marble Coast Grand Prix,Nico Alvarez,Hyperion Motorsport,2,0,0.7685962478225655,1,True,False,Connor Novikov,1,2,True,1.0
+2032,22,Redstone Grand Prix,Hao Holm,Apex Motorsport,1,1,0.7804760004964476,1,True,True,Hao Holm,1,1,True,1.0
+2032,23,Twilight Bay Grand Prix,Anders Marino,Solar GP,5,0,0.8630297726445808,1,True,False,Seojun Andersen,3,5,False,0.0
+2032,24,Aurora Grand Prix,Anders Marino,Solar GP,4,0,0.8882320664782588,1,True,False,Rafael Choi,1,2,True,1.0
+2033,1,Grand Prix of Solaria,Rohan Jung,Apex Motorsport,1,0,0.923764605648638,1,True,False,Nico Suzuki,2,3,False,0.0
+2033,2,Northlight Grand Prix,Pieter Diallo,Solar GP,1,0,0.9680140546236271,1,True,False,Rohan Jung,2,2,False,0.0
+2033,3,Meridian Grand Prix,Anders Karlsson,Titan Racing,2,0,0.9000156526831289,1,True,False,Junho Novak,1,5,True,1.0
+2033,4,Desert Bloom Grand Prix,Rohan Jung,Apex Motorsport,1,1,0.9193932463247543,1,True,True,Rohan Jung,1,1,True,1.0
+2033,5,Crimson Bay Grand Prix,Rohan Jung,Apex Motorsport,1,0,0.9208215835334357,1,True,False,Nico Suzuki,4,5,False,0.0
+2033,6,Silverwind Grand Prix,Rohan Jung,Apex Motorsport,2,0,0.8697484660353854,1,True,False,Junho Novak,3,6,False,0.0
+2033,7,Copper Hills Grand Prix,Rohan Jung,Apex Motorsport,1,1,0.8370976625465082,1,True,True,Rohan Jung,1,1,True,1.0
+2033,8,Monsoon Coast Grand Prix,Rohan Jung,Apex Motorsport,1,0,0.8889779275178942,1,True,False,Yuri Bernard,2,3,False,0.0
+2033,9,Iron Harbor Grand Prix,Julien Farouk,Red Falcon Racing,1,0,0.9238563652661849,1,True,False,Junho Novak,4,9,False,0.0
+2033,10,Golden Delta Grand Prix,Nico Alvarez,Solar GP,2,0,0.8932918729485538,1,True,False,Rohan Jung,1,2,True,1.0
+2033,11,Azure Coast Grand Prix,Rohan Jung,Apex Motorsport,1,0,0.8457905847054188,1,True,False,Omar Sato,8,13,False,0.0
+2033,12,Sable Dunes Grand Prix,Rohan Jung,Apex Motorsport,1,0,0.8985695546253569,1,True,False,Junho Novak,2,7,False,0.0
+2033,13,Highland Grand Prix,Rohan Jung,Apex Motorsport,1,0,0.8979799500858481,1,True,False,Julien Farouk,3,2,False,0.0
+2033,14,Rivermouth Grand Prix,Rohan Jung,Apex Motorsport,1,1,0.8792388566695701,1,True,True,Rohan Jung,1,1,True,1.0
+2033,15,Frostpeak Grand Prix,Andrej Farouk,Red Falcon Racing,2,0,0.737883876124206,1,True,False,Junho Novak,1,5,True,1.0
+2033,16,Sunbelt Grand Prix,Henrik Suzuki,Velocity GP,6,0,0.91133790300962,1,True,False,Rohan Jung,2,2,False,0.0
+2033,17,Obsidian Grand Prix,Nico Alvarez,Solar GP,2,0,0.9295223224031077,1,True,False,Miles Park,6,4,False,0.0
+2033,18,Palmgrove Grand Prix,Rohan Jung,Apex Motorsport,1,1,0.8254982419238368,1,True,True,Rohan Jung,1,1,True,1.0
+2033,19,Starling Grand Prix,Rohan Jung,Apex Motorsport,1,1,0.8244626955119558,1,True,True,Rohan Jung,1,1,True,1.0
+2033,20,Verdant Valley Grand Prix,Anders Karlsson,Titan Racing,3,0,0.8864201884297078,1,True,False,Rohan Jung,2,4,False,0.0
+2033,21,Marble Coast Grand Prix,Pieter Diallo,Solar GP,2,0,0.9697604265047642,1,True,False,Rohan Jung,4,5,False,0.0
+2033,22,Redstone Grand Prix,Pieter Diallo,Solar GP,5,0,0.8522004633440324,1,True,False,Julien Farouk,11,7,False,0.0
+2033,23,Twilight Bay Grand Prix,Pieter Diallo,Solar GP,4,0,0.9104091583287628,1,True,False,Rohan Jung,1,4,True,1.0
+2033,24,Aurora Grand Prix,Anders Karlsson,Titan Racing,5,0,0.795411422815779,1,True,False,Rohan Jung,1,4,True,1.0
+2034,1,Grand Prix of Solaria,Henrik Schmidt,Red Falcon Racing,4,0,0.946808976617601,1,True,False,Gabriel Rossi,1,4,True,1.0
+2034,2,Northlight Grand Prix,Hao Wagner,Velocity GP,1,0,0.9930848756022246,1,True,False,Henrik Schmidt,4,2,False,0.0
+2034,3,Meridian Grand Prix,Hao Wagner,Velocity GP,6,0,0.940308842713556,1,True,False,Jasper Nowak,4,2,False,0.0
+2034,4,Desert Bloom Grand Prix,Hao Wagner,Velocity GP,2,0,0.9874997721959233,1,True,False,Junho Novak,1,5,True,1.0
+2034,5,Crimson Bay Grand Prix,Hao Wagner,Velocity GP,1,0,0.9942611757662194,1,True,False,Jasper Nowak,2,3,False,0.0
+2034,6,Silverwind Grand Prix,Hao Wagner,Velocity GP,3,0,0.9865283725253845,1,True,False,Magnus Solberg,4,5,False,0.0
+2034,7,Copper Hills Grand Prix,Henrik Schmidt,Red Falcon Racing,2,1,0.9670152409881649,1,True,True,Henrik Schmidt,2,1,False,0.0
+2034,8,Monsoon Coast Grand Prix,Henrik Schmidt,Red Falcon Racing,3,0,0.9704824843856453,1,True,False,Ethan Dubois,5,7,False,0.0
+2034,9,Iron Harbor Grand Prix,Hao Wagner,Velocity GP,4,0,0.9806321248701122,1,True,False,Henrik Schmidt,3,2,False,0.0
+2034,10,Golden Delta Grand Prix,Henrik Schmidt,Red Falcon Racing,4,0,0.9188751781874613,1,True,False,Gabriel Rossi,1,2,True,1.0
+2034,11,Azure Coast Grand Prix,Harry Novikov,Solar GP,2,0,0.9617300059828138,1,True,False,Jasper Nowak,1,2,True,1.0
+2034,12,Sable Dunes Grand Prix,Harry Novikov,Solar GP,4,0,0.9365846348469844,1,True,False,Alejandro Taylor,2,6,False,0.0
+2034,13,Highland Grand Prix,Harry Novikov,Solar GP,3,0,0.9516778053480593,1,True,False,Ethan Dubois,1,4,True,1.0
+2034,14,Rivermouth Grand Prix,Jasper Nowak,Titan Racing,1,1,0.8949737863344631,1,True,True,Jasper Nowak,1,1,True,1.0
+2034,15,Frostpeak Grand Prix,Henrik Schmidt,Red Falcon Racing,3,0,0.9689684034466989,1,True,False,Jasper Nowak,2,3,False,0.0
+2034,16,Sunbelt Grand Prix,Henrik Schmidt,Red Falcon Racing,2,0,0.9731474480944711,1,True,False,Ethan Dubois,4,7,False,0.0

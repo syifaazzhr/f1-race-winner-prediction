@@ -1,0 +1,7 @@
+Comparison,Metric,Difference,CI low,CI high,Verdict
+Model vs Pole position (grid_position = 1),Top-1,-0.15625,-0.28125,-0.03125,Model worse
+Model vs Pole position (grid_position = 1),Top-3,-0.125,-0.265625,0.015625,Not distinguishable
+Model vs Highest prior driver win rate,Top-1,-0.046875,-0.15625,0.0625,Not distinguishable
+Model vs Highest prior driver win rate,Top-3,0.21875,0.046875,0.390625,Model better
+Model vs Highest constructor recent points,Top-1,-0.03125,-0.15625,0.09375,Not distinguishable
+Model vs Highest constructor recent points,Top-3,0.015625,-0.171875,0.203125,Not distinguishable

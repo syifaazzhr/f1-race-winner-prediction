@@ -1,0 +1,11 @@
+Candidate,Raw features,Top-1 (%),Top-1 95% CI (%),Top-3 (%),MRR,Top-1 vs pole (pp),95% CI of difference (pp),Verdict
+Pole position rule,1,31.8,25.5 to 38.5,68.2,0.528,0.0,-,Reference
+1. Grid position only,1,31.8,25.5 to 38.5,68.2,0.528,0.0,0.0 to 0.0,Not distinguishable
+2. + Qualifying times,6,31.8,25.5 to 38.5,68.2,0.528,0.0,0.0 to 0.0,Not distinguishable
+3. + Historical driver performance,15,30.2,24.0 to 36.5,68.2,0.523,-1.6,-4.7 to 1.6,Not distinguishable
+4. + Historical constructor performance,20,28.1,21.9 to 34.4,61.5,0.5,-3.6,-8.9 to 1.1,Not distinguishable
+"5. + Race format, strategy, engine",23,28.6,22.4 to 34.9,61.5,0.504,-3.1,-8.3 to 1.6,Not distinguishable
+6. + Circuit information,28,29.2,22.9 to 35.4,61.5,0.507,-2.6,-7.8 to 2.1,Not distinguishable
+7. + Season and round,30,29.2,22.9 to 35.4,62.5,0.507,-2.6,-7.8 to 2.1,Not distinguishable
+8. + Driver identity,31,30.2,24.0 to 37.0,57.8,0.504,-1.6,-7.8 to 4.7,Not distinguishable
+9. + Constructor identity (full model),32,32.8,26.0 to 39.6,58.3,0.513,1.0,-5.7 to 7.8,Not distinguishable

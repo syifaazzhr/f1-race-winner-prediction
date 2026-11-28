@@ -181,3 +181,9 @@ The modelling notebook saves the following files to `model/`:
 - `f1_feature_group_importance.csv` — feature-group permutation importance.
 - `f1_followup_cv_summary.csv` and `f1_followup_cv_by_fold.csv` — rolling-origin follow-up results.
 - `f1_classification_threshold.txt` and `f1_run_config.json` — selected threshold and run configuration.
+
+## Data
+
+The dataset is synthetic.
+
+- **Source and licence:** https://www.kaggle.com/datasets/crystalbaby/f1-ultimate-analytics-dataset
